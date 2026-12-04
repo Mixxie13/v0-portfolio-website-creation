@@ -1,3 +1,4 @@
+
 "use client"
 
 import Link from "next/link"
@@ -6,109 +7,103 @@ import { ArrowUpRight } from "lucide-react"
 
 const caseStudies = [
   {
-    company: "BlueCloudUSA",
-    role: "Operations Manager & Executive Assistant",
+    title: "CRM & Customer Operations",
+    role: "Operations Management & CRM Administration",
     positioning:
-      "Business operations, customer onboarding coordination, CRM administration, compliance management, billing operations, and operational documentation.",
+      "Customer onboarding, CRM administration, operational workflows, process documentation, and business systems coordination.",
     challenge:
-      "BlueCloudUSA needed to establish scalable operational systems across customer onboarding, ACH migration support, compliance management, and CRM administration while maintaining quality and team coordination.",
+      "A service-based organization needed more structured processes for customer onboarding, account administration, internal coordination, and recurring operational activities.",
     solution:
-      "Established operational framework using Zoho CRM and Zoho Projects for customer workflow management, coordinated ACH migration initiatives and customer verification processes, structured 10DLC compliance tracking and documentation, developed SOPs for repeatable operational processes, and supported planning for AI voice agent implementation.",
+      "Supported CRM administration, structured customer onboarding workflows, coordinated account and operational processes, developed standard operating procedures, and supported planning for business systems improvements.",
     systemsUsed: [
-      "Zoho CRM",
-      "Zoho Projects",
-      "Stripe",
-      "Google Workspace",
-      "Microsoft Office",
-      "WhatsApp",
+      "CRM Systems",
+      "Project Management",
+      "Billing Workflows",
+      "Business Documentation",
+      "Collaboration Tools",
     ],
     operationalCoordination:
-      "Coordinated customer onboarding workflows, managed ACH migration support and verification processes, tracked 10DLC compliance submissions and approvals, liaised with internal teams on vendor relationships, provided executive support and billing administration.",
+      "Coordinated customer onboarding, maintained operational follow-ups, supported account administration, documented recurring procedures, and helped teams manage responsibilities across customer-facing processes.",
     outcome:
-      "Improved operational visibility and accountability across departments, established repeatable onboarding and compliance processes, coordinated successful ACH migration, provided foundational support for planned VoIP and AI voice agent initiatives.",
+      "Supported clearer operational responsibilities, more consistent onboarding procedures, improved workflow coordination, and better documentation of recurring business activities.",
     responsibilities: [
-      "Managed day-to-day operational support across customer onboarding, billing, CRM administration, and client communications",
-      "Coordinated onboarding processes and account activations",
-      "Managed customer follow-ups and implementation workflows",
-      "Supported ACH migration initiatives and customer verification processes",
-      "Oversaw customer communication, escalations, and service coordination",
-      "Managed Zoho Projects tasks and operational workflows",
-      "Coordinated internal teams and vendor relationships",
-      "Managed 10DLC campaign compliance submissions, revisions, and approvals",
-      "Investigated billing inquiries and customer account concerns",
-      "Created SOPs, documentation, and repeatable operational processes",
-      "Supported AI voice automation implementation planning and coordination",
-    ],
-    href: "/case-studies/bluecloudusa",
-  },
-  {
-    company: "The Lucky Harvest",
-    role: "Operations Manager | Zoho Consultant | Systems Support",
-    positioning:
-      "Business systems optimization, operational process improvement, inventory management, product data architecture, and operational workflow design.",
-    challenge:
-      "The Lucky Harvest needed to synchronize product data between WooCommerce and inventory systems, improve order workflow coordination, and establish scalable operational processes to support growing e-commerce operations.",
-    solution:
-      "Designed Zoho Inventory architecture and operational workflows, developed WooCommerce to Zoho synchronization strategy, structured product management workflows using Zoho Flow, created centralized product and order management processes, and established scalable operational systems in Simpro.",
-    systemsUsed: [
-      "Zoho CRM",
-      "Zoho Inventory",
-      "Zoho Flow",
-      "WooCommerce",
-      "Simpro",
-      "Make.com",
-    ],
-    operationalCoordination:
-      "Coordinated product data management between WooCommerce and Zoho Inventory, structured order workflow processes, designed product-to-job mapping in Simpro, improved data organization and reporting structures, established operational process documentation.",
-    outcome:
-      "Improved product data accuracy and synchronization, reduced manual data entry, enabled real-time product visibility across platforms, established scalable operational infrastructure and repeatable processes.",
-    responsibilities: [
-      "Designed and implemented Zoho operational workflows",
-      "Built product management and inventory processes",
-      "Developed WooCommerce to Zoho synchronization strategy",
-      "Structured automation scenarios using Make.com",
-      "Structured operational systems and business workflows",
+      "Managed customer onboarding and operational support",
+      "Supported CRM administration and customer record management",
+      "Coordinated account setup and customer follow-ups",
+      "Managed recurring operational tasks and workflows",
+      "Supported customer communication and service coordination",
+      "Coordinated internal teams and operational handoffs",
       "Developed SOPs and process documentation",
-      "Created process maps and operational frameworks",
-      "Improved data management and reporting structures",
-      "Established scalable operational processes",
-      "Designed centralized product and information management workflows",
+      "Supported billing-related administrative activities",
+      "Assisted with business systems planning",
     ],
-    href: "/case-studies/the-lucky-harvest",
+    href: "/case-studies/crm-customer-operations",
   },
   {
-    company: "We Clear Junk",
-    role: "Zoho Systems Implementor & Financial Reporting Analyst",
+    title: "E-commerce & Inventory Integration",
+    role: "Systems Integration & Operations Consulting",
     positioning:
-      "CRM implementation, systems architecture, operational reporting, process optimization, automation planning, and business intelligence.",
+      "Inventory workflows, product data coordination, e-commerce systems integration, process automation, and operational workflow design.",
     challenge:
-      "We Clear Junk needed to implement a comprehensive CRM system to manage lead-to-job workflows, establish customer service ticketing, create reporting dashboards, and build financial visibility across operations.",
+      "An e-commerce operation needed more consistent product information between its sales and inventory systems, clearer order workflows, and more structured operational processes.",
     solution:
-      "Led Zoho CRM implementation planning, designed customer lifecycle workflows from lead to job completion, structured Zoho Desk for customer service, created financial reporting frameworks, and planned automation strategies using Make.com and Zoho Flow.",
+      "Designed inventory management workflows, developed product data synchronization strategies, mapped order and product processes, structured automation scenarios, and documented repeatable operational procedures.",
     systemsUsed: [
-      "Zoho CRM",
-      "Zoho Desk",
-      "Zoho Flow",
-      "Make.com",
-      "Freshdesk",
+      "Inventory Management",
+      "E-commerce Platforms",
+      "CRM Systems",
+      "Integration Tools",
+      "Workflow Automation",
     ],
-    automationLogic:
-      "Automated lead-to-job workflow processes, implemented customer lifecycle automations, structured ticket management and escalation workflows, created KPI dashboards for management visibility.",
+    operationalCoordination:
+      "Coordinated product information workflows, mapped inventory and order processes, supported integration planning, organized operational data, and developed documentation for connected business systems.",
     outcome:
-      "Established scalable CRM infrastructure, improved lead tracking and conversion visibility, created comprehensive financial reporting for better decision-making, reduced manual handoff errors.",
+      "Supported more consistent product information, clearer inventory workflows, reduced reliance on repetitive manual processes, and better coordination between operational systems.",
     responsibilities: [
-      "Led Zoho systems implementation planning",
-      "Designed CRM architecture and customer workflows",
-      "Created business process maps and operational frameworks",
-      "Developed lead-to-job lifecycle workflows",
-      "Structured customer service and ticket management systems",
-      "Planned automation and workflow strategies",
-      "Designed reporting structures and KPI dashboards",
-      "Built financial reporting frameworks and management visibility tools",
-      "Improved operational reporting processes",
-      "Developed process documentation and implementation plans",
+      "Designed inventory and product management workflows",
+      "Developed product data synchronization strategies",
+      "Mapped e-commerce and order management processes",
+      "Structured workflow automation scenarios",
+      "Supported integration planning between business systems",
+      "Created process maps and operational documentation",
+      "Organized product information management workflows",
+      "Supported reporting and data organization",
+      "Developed repeatable operational procedures",
     ],
-    href: "/case-studies/we-clear-junk",
+    href: "/case-studies/ecommerce-inventory-integration",
+  },
+  {
+    title: "CRM Architecture & Business Reporting",
+    role: "CRM Systems Implementation & Reporting",
+    positioning:
+      "CRM architecture, customer lifecycle workflows, service management, KPI reporting, automation planning, and operational visibility.",
+    challenge:
+      "A service-based business needed a more structured CRM environment to manage customer activity, organize service workflows, improve reporting visibility, and support future automation.",
+    solution:
+      "Designed CRM architecture, mapped customer lifecycle processes, structured service management workflows, developed reporting frameworks, and planned automation strategies to support more organized operations.",
+    systemsUsed: [
+      "CRM Systems",
+      "Customer Service Platforms",
+      "Workflow Automation",
+      "Reporting Tools",
+      "Integration Platforms",
+    ],
+    operationalCoordination:
+      "Mapped customer processes, structured service workflows, coordinated CRM implementation planning, developed reporting frameworks, and documented operational requirements for connected systems.",
+    outcome:
+      "Established a clearer CRM implementation framework, more structured customer workflows, improved reporting organization, and a stronger foundation for future automation.",
+    responsibilities: [
+      "Designed CRM architecture and customer workflows",
+      "Mapped customer lifecycle processes",
+      "Structured customer service and ticket workflows",
+      "Developed business process maps",
+      "Planned workflow automation strategies",
+      "Designed KPI reporting structures",
+      "Developed financial reporting frameworks",
+      "Supported implementation planning",
+      "Created operational process documentation",
+    ],
+    href: "/case-studies/crm-business-reporting",
   },
 ]
 
@@ -123,7 +118,9 @@ export function Experience() {
     >
       <div className="site-container">
         <div className="text-center mb-16">
-          <p className="eyebrow">02 / REAL BUSINESS, REAL SYSTEMS</p>
+          <p className="eyebrow">
+            02 / REAL BUSINESS, REAL SYSTEMS
+          </p>
 
           <h2
             id="case-studies-heading"
@@ -133,8 +130,10 @@ export function Experience() {
           </h2>
 
           <p className="text-muted-foreground text-lg max-w-2xl mx-auto text-balance">
-            Proven expertise in CRM implementation, systems architecture,
-            business process automation, and operational transformation.
+            Explore selected examples of my work in CRM
+            implementation, systems architecture, business
+            process automation, and operational transformation.
+            Client identities have been omitted for privacy.
           </p>
         </div>
 
@@ -144,7 +143,7 @@ export function Experience() {
             <div className="space-y-3 lg:sticky lg:top-24">
               {caseStudies.map((study, index) => (
                 <button
-                  key={study.company}
+                  key={study.title}
                   type="button"
                   onClick={() => setActiveIndex(index)}
                   aria-pressed={activeIndex === index}
@@ -156,7 +155,7 @@ export function Experience() {
                   }`}
                 >
                   <div className="font-bold text-sm text-foreground">
-                    {study.company}
+                    {study.title}
                   </div>
 
                   <div
@@ -177,7 +176,7 @@ export function Experience() {
           <div className="lg:col-span-2">
             {caseStudies.map((study, index) => (
               <div
-                key={study.company}
+                key={study.title}
                 id={`case-study-${index}`}
                 className={`transition-all duration-300 ${
                   activeIndex === index
@@ -189,7 +188,7 @@ export function Experience() {
                   {/* Header */}
                   <div>
                     <h3 className="text-3xl font-bold text-foreground mb-2">
-                      {study.company}
+                      {study.title}
                     </h3>
 
                     <p className="text-primary font-semibold mb-3">
@@ -264,7 +263,7 @@ export function Experience() {
                     </h4>
 
                     <p className="text-muted-foreground leading-relaxed">
-                      {study.operationalCoordination ?? study.automationLogic}
+                      {study.operationalCoordination}
                     </p>
                   </div>
 
@@ -290,18 +289,20 @@ export function Experience() {
                     </h4>
 
                     <ul className="space-y-2">
-                      {study.responsibilities.map((responsibility) => (
-                        <li
-                          key={responsibility}
-                          className="text-muted-foreground text-sm flex gap-3"
-                        >
-                          <span className="text-primary font-bold mt-1">
-                            →
-                          </span>
+                      {study.responsibilities.map(
+                        (responsibility) => (
+                          <li
+                            key={responsibility}
+                            className="text-muted-foreground text-sm flex gap-3"
+                          >
+                            <span className="text-primary font-bold mt-1">
+                              →
+                            </span>
 
-                          <span>{responsibility}</span>
-                        </li>
-                      ))}
+                            <span>{responsibility}</span>
+                          </li>
+                        )
+                      )}
                     </ul>
                   </div>
 
@@ -310,10 +311,13 @@ export function Experience() {
                     <Link
                       href={study.href}
                       className="inline-flex items-center gap-2 text-primary font-semibold hover:text-accent transition-colors"
-                      aria-label={`View the full ${study.company} case study`}
+                      aria-label={`View the full ${study.title} case study`}
                     >
                       View full case study
-                      <ArrowUpRight size={17} aria-hidden="true" />
+                      <ArrowUpRight
+                        size={17}
+                        aria-hidden="true"
+                      />
                     </Link>
                   </div>
                 </article>
