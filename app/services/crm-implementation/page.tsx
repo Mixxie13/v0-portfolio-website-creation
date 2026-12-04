@@ -1,3 +1,4 @@
+
 import type { Metadata } from "next"
 import Link from "next/link"
 import {
@@ -7,7 +8,6 @@ import {
   Check,
   Database,
   GitBranch,
-  Layers3,
   Settings2,
   Workflow,
 } from "lucide-react"
@@ -95,22 +95,22 @@ const deliverables = [
 
 const caseStudies = [
   {
-    company: "We Clear Junk",
+    title: "CRM Architecture & Business Reporting",
     description:
-      "Zoho CRM implementation planning, lead-to-job lifecycle workflows, customer service systems, reporting, and automation strategy.",
-    href: "/case-studies/we-clear-junk",
+      "CRM architecture, customer lifecycle workflows, service management processes, KPI reporting, and automation planning.",
+    href: "/case-studies/crm-business-reporting",
   },
   {
-    company: "The Lucky Harvest",
+    title: "E-commerce & Inventory Integration",
     description:
-      "Zoho CRM and inventory workflows connecting product data, order processes, automation, and operational systems.",
-    href: "/case-studies/the-lucky-harvest",
+      "CRM and inventory workflows, product data coordination, e-commerce processes, and connected operational systems.",
+    href: "/case-studies/ecommerce-inventory-integration",
   },
   {
-    company: "BlueCloudUSA",
+    title: "CRM & Customer Operations",
     description:
-      "CRM administration, customer onboarding, operational workflows, compliance coordination, and business process documentation.",
-    href: "/case-studies/bluecloudusa",
+      "CRM administration, customer onboarding, operational coordination, and business process documentation.",
+    href: "/case-studies/crm-customer-operations",
   },
 ]
 
@@ -429,8 +429,9 @@ export default function CRMImplementationPage() {
             </div>
 
             <p>
-              Explore examples of CRM implementation, administration,
-              automation, reporting, and connected operational workflows.
+              Explore anonymous examples of CRM implementation,
+              administration, automation, reporting, and connected
+              operational workflows.
             </p>
           </div>
 
@@ -439,14 +440,14 @@ export default function CRMImplementationPage() {
               <Link
                 href={study.href}
                 className="service-case-card"
-                key={study.company}
+                key={study.title}
               >
                 <div>
                   <span className="service-card-label">
-                    CASE STUDY
+                    ANONYMOUS CASE STUDY
                   </span>
 
-                  <h3>{study.company}</h3>
+                  <h3>{study.title}</h3>
 
                   <p>{study.description}</p>
                 </div>
