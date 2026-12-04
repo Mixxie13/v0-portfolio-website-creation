@@ -144,16 +144,16 @@ const helpWith = [
 
 const caseStudies = [
   {
-    company: "BlueCloudUSA",
+    title: "CRM & Customer Operations",
     description:
-      "Operational systems work covering customer onboarding, CRM administration, compliance processes, documentation, ACH migration support, and day-to-day business operations.",
-    href: "/case-studies/bluecloudusa",
+      "Operational systems work covering customer onboarding, CRM administration, process documentation, account coordination, and day-to-day business operations.",
+    href: "/case-studies/crm-customer-operations",
   },
   {
-    company: "The Lucky Harvest",
+    title: "E-commerce & Inventory Integration",
     description:
-      "Operational coordination across product data, inventory, order workflows, e-commerce systems, automation, and process management.",
-    href: "/case-studies/the-lucky-harvest",
+      "Operational coordination across product data, inventory management, order workflows, e-commerce systems, and process documentation.",
+    href: "/case-studies/ecommerce-inventory-integration",
   },
 ]
 
@@ -482,12 +482,12 @@ export default function WorkflowOperationsConsultingPage() {
               <Link
                 href={study.href}
                 className="service-case-card"
-                key={study.company}
+                key={study.title}
               >
                 <div>
-                  <span className="service-card-label">CASE STUDY</span>
+                  <span className="service-card-label">ANONYMOUS CASE STUDY</span>
 
-                  <h3>{study.company}</h3>
+                  <h3>{study.title}</h3>
 
                   <p>{study.description}</p>
                 </div>
