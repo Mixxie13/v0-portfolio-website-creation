@@ -1,327 +1,409 @@
-"use client"
 
+import type { Metadata } from "next"
 import Link from "next/link"
-import { useState } from "react"
-import { ArrowUpRight } from "lucide-react"
+import {
+  ArrowLeft,
+  ArrowUpRight,
+  BarChart3,
+  Check,
+  Database,
+  GitBranch,
+  Headphones,
+  Workflow,
+} from "lucide-react"
 
-const caseStudies = [
+const siteUrl = "https://work-with-vega.vercel.app"
+const pagePath = "/case-studies/crm-business-reporting"
+const pageUrl = `${siteUrl}${pagePath}`
+
+export const metadata: Metadata = {
+  title: "CRM Architecture & Business Reporting | Case Study",
+  description:
+    "An anonymous case study exploring CRM architecture, customer workflows, service processes, business reporting, and automation planning.",
+  alternates: {
+    canonical: pagePath,
+  },
+  robots: {
+    index: false,
+    follow: false,
+    googleBot: {
+      index: false,
+      follow: false,
+    },
+  },
+  openGraph: {
+    title: "CRM Architecture & Business Reporting | Vega Morada",
+    description:
+      "An anonymous CRM and reporting project covering customer workflows, service systems, KPI dashboards, and automation planning.",
+    url: pageUrl,
+    type: "article",
+  },
+}
+
+const focusAreas = [
   {
-    company: "BlueCloudUSA",
-    role: "Operations Manager & Executive Assistant",
-    positioning:
-      "Business operations, customer onboarding coordination, CRM administration, compliance management, billing operations, and operational documentation.",
-    challenge:
-      "BlueCloudUSA needed to establish scalable operational systems across customer onboarding, ACH migration support, compliance management, and CRM administration while maintaining quality and team coordination.",
-    solution:
-      "Established operational framework using Zoho CRM and Zoho Projects for customer workflow management, coordinated ACH migration initiatives and customer verification processes, structured 10DLC compliance tracking and documentation, developed SOPs for repeatable operational processes, and supported planning for AI voice agent implementation.",
-    systemsUsed: [
-      "Zoho CRM",
-      "Zoho Projects",
-      "Stripe",
-      "Google Workspace",
-      "Microsoft Office",
-      "WhatsApp",
-    ],
-    operationalCoordination:
-      "Coordinated customer onboarding workflows, managed ACH migration support and verification processes, tracked 10DLC compliance submissions and approvals, liaised with internal teams on vendor relationships, provided executive support and billing administration.",
-    outcome:
-      "Improved operational visibility and accountability across departments, established repeatable onboarding and compliance processes, coordinated successful ACH migration, provided foundational support for planned VoIP and AI voice agent initiatives.",
-    responsibilities: [
-      "Managed day-to-day operational support across customer onboarding, billing, CRM administration, and client communications",
-      "Coordinated onboarding processes and account activations",
-      "Managed customer follow-ups and implementation workflows",
-      "Supported ACH migration initiatives and customer verification processes",
-      "Oversaw customer communication, escalations, and service coordination",
-      "Managed Zoho Projects tasks and operational workflows",
-      "Coordinated internal teams and vendor relationships",
-      "Managed 10DLC campaign compliance submissions, revisions, and approvals",
-      "Investigated billing inquiries and customer account concerns",
-      "Created SOPs, documentation, and repeatable operational processes",
-      "Supported AI voice automation implementation planning and coordination",
-    ],
-    href: "/case-studies/bluecloudusa",
+    title: "CRM architecture",
+    description:
+      "Designed CRM structures around customer records, pipeline activity, and operational requirements.",
+    icon: Database,
   },
   {
-    company: "The Lucky Harvest",
-    role: "Operations Manager | Zoho Consultant | Systems Support",
-    positioning:
-      "Business systems optimization, operational process improvement, inventory management, product data architecture, and operational workflow design.",
-    challenge:
-      "The Lucky Harvest needed to synchronize product data between WooCommerce and inventory systems, improve order workflow coordination, and establish scalable operational processes to support growing e-commerce operations.",
-    solution:
-      "Designed Zoho Inventory architecture and operational workflows, developed WooCommerce to Zoho synchronization strategy, structured product management workflows using Zoho Flow, created centralized product and order management processes, and established scalable operational systems in Simpro.",
-    systemsUsed: [
-      "Zoho CRM",
-      "Zoho Inventory",
-      "Zoho Flow",
-      "WooCommerce",
-      "Simpro",
-      "Make.com",
-    ],
-    operationalCoordination:
-      "Coordinated product data management between WooCommerce and Zoho Inventory, structured order workflow processes, designed product-to-job mapping in Simpro, improved data organization and reporting structures, established operational process documentation.",
-    outcome:
-      "Improved product data accuracy and synchronization, reduced manual data entry, enabled real-time product visibility across platforms, established scalable operational infrastructure and repeatable processes.",
-    responsibilities: [
-      "Designed and implemented Zoho operational workflows",
-      "Built product management and inventory processes",
-      "Developed WooCommerce to Zoho synchronization strategy",
-      "Structured automation scenarios using Make.com",
-      "Structured operational systems and business workflows",
-      "Developed SOPs and process documentation",
-      "Created process maps and operational frameworks",
-      "Improved data management and reporting structures",
-      "Established scalable operational processes",
-      "Designed centralized product and information management workflows",
-    ],
-    href: "/case-studies/the-lucky-harvest",
+    title: "Customer workflows",
+    description:
+      "Mapped customer lifecycle processes from initial inquiry through operational follow-up.",
+    icon: Workflow,
   },
   {
-    company: "We Clear Junk",
-    role: "Zoho Systems Implementor & Financial Reporting Analyst",
-    positioning:
-      "CRM implementation, systems architecture, operational reporting, process optimization, automation planning, and business intelligence.",
-    challenge:
-      "We Clear Junk needed to implement a comprehensive CRM system to manage lead-to-job workflows, establish customer service ticketing, create reporting dashboards, and build financial visibility across operations.",
-    solution:
-      "Led Zoho CRM implementation planning, designed customer lifecycle workflows from lead to job completion, structured Zoho Desk for customer service, created financial reporting frameworks, and planned automation strategies using Make.com and Zoho Flow.",
-    systemsUsed: [
-      "Zoho CRM",
-      "Zoho Desk",
-      "Zoho Flow",
-      "Make.com",
-      "Freshdesk",
-    ],
-    automationLogic:
-      "Automated lead-to-job workflow processes, implemented customer lifecycle automations, structured ticket management and escalation workflows, created KPI dashboards for management visibility.",
-    outcome:
-      "Established scalable CRM infrastructure, improved lead tracking and conversion visibility, created comprehensive financial reporting for better decision-making, reduced manual handoff errors.",
-    responsibilities: [
-      "Led Zoho systems implementation planning",
-      "Designed CRM architecture and customer workflows",
-      "Created business process maps and operational frameworks",
-      "Developed lead-to-job lifecycle workflows",
-      "Structured customer service and ticket management systems",
-      "Planned automation and workflow strategies",
-      "Designed reporting structures and KPI dashboards",
-      "Built financial reporting frameworks and management visibility tools",
-      "Improved operational reporting processes",
-      "Developed process documentation and implementation plans",
-    ],
-    href: "/case-studies/we-clear-junk",
+    title: "Customer service systems",
+    description:
+      "Structured service and ticket management workflows to support organized issue tracking.",
+    icon: Headphones,
+  },
+  {
+    title: "Reporting & visibility",
+    description:
+      "Designed KPI dashboards, financial reporting frameworks, and management reporting structures.",
+    icon: BarChart3,
+  },
+  {
+    title: "Automation planning",
+    description:
+      "Developed workflow and automation plans to reduce repetitive handoffs between business processes.",
+    icon: GitBranch,
   },
 ]
 
-export function Experience() {
-  const [activeIndex, setActiveIndex] = useState(0)
+const responsibilities = [
+  "Designed CRM architecture and customer workflows",
+  "Mapped customer lifecycle processes",
+  "Structured customer service and ticket workflows",
+  "Developed operational process documentation",
+  "Planned workflow automation",
+  "Designed KPI reporting structures",
+  "Developed financial reporting frameworks",
+  "Supported implementation planning",
+  "Improved operational reporting organization",
+]
 
+const outcomes = [
+  "A clearer CRM implementation framework",
+  "More structured customer lifecycle processes",
+  "Improved reporting visibility",
+  "Better organized service workflows",
+  "A stronger foundation for automation",
+]
+
+const caseStudySchema = {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "@id": `${pageUrl}#article`,
+  headline:
+    "CRM Architecture & Business Reporting — Anonymous Case Study",
+  description:
+    "An anonymous project example covering CRM architecture, customer workflows, service systems, reporting, and automation planning.",
+  url: pageUrl,
+  mainEntityOfPage: pageUrl,
+  author: {
+    "@type": "Person",
+    "@id": `${siteUrl}/#vega-morada`,
+    name: "Vega Morada",
+    url: siteUrl,
+  },
+}
+
+export default function CRMBusinessReportingCaseStudyPage() {
   return (
-    <section
-      id="case-studies"
-      className="section-space case-studies-section"
-      aria-labelledby="case-studies-heading"
-    >
-      <div className="site-container">
-        <div className="text-center mb-16">
-          <p className="eyebrow">02 / REAL BUSINESS, REAL SYSTEMS</p>
+    <main>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(caseStudySchema).replace(
+            /</g,
+            "\\u003c"
+          ),
+        }}
+      />
 
-          <h2
-            id="case-studies-heading"
-            className="text-4xl md:text-5xl font-bold text-foreground mb-4"
-          >
-            The work behind the workflows.
-          </h2>
+      <section className="section">
+        <div className="site-container">
+          <Link href="/#case-studies" className="back-link">
+            <ArrowLeft size={16} aria-hidden="true" />
+            Back to case studies
+          </Link>
 
-          <p className="text-muted-foreground text-lg max-w-2xl mx-auto text-balance">
-            Proven expertise in CRM implementation, systems architecture,
-            business process automation, and operational transformation.
-          </p>
-        </div>
+          <div className="service-page-hero">
+            <div>
+              <p className="eyebrow">
+                ANONYMOUS CASE STUDY · CRM · REPORTING
+              </p>
 
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-12">
-          {/* Case Study Navigation */}
-          <div className="lg:col-span-1">
-            <div className="space-y-3 lg:sticky lg:top-24">
-              {caseStudies.map((study, index) => (
-                <button
-                  key={study.company}
-                  type="button"
-                  onClick={() => setActiveIndex(index)}
-                  aria-pressed={activeIndex === index}
-                  aria-controls={`case-study-${index}`}
-                  className={`w-full text-left p-4 rounded-lg transition-all duration-300 ${
-                    activeIndex === index
-                      ? "glass-effect bg-gradient-to-r from-primary/20 to-secondary/20 border border-primary/50 hover-glow"
-                      : "glass-effect border border-border/50 hover:border-primary/30"
-                  }`}
-                >
-                  <div className="font-bold text-sm text-foreground">
-                    {study.company}
-                  </div>
+              <h1>
+                CRM Architecture
+                <br />
+                <span className="gradient-text">
+                  &amp; Business Reporting.
+                </span>
+              </h1>
+            </div>
 
-                  <div
-                    className={`text-xs mt-1 ${
-                      activeIndex === index
-                        ? "text-accent"
-                        : "text-muted-foreground"
-                    }`}
-                  >
-                    {study.role}
-                  </div>
-                </button>
-              ))}
+            <div>
+              <p className="service-page-intro">
+                A project example focused on CRM structure,
+                customer workflows, service management,
+                reporting frameworks, and automation planning.
+                Client-identifying information has been omitted.
+              </p>
+
+              <div className="service-skills">
+                <span>CRM Architecture</span>
+                <span>Customer Workflows</span>
+                <span>KPI Reporting</span>
+                <span>Automation Planning</span>
+              </div>
             </div>
           </div>
+        </div>
+      </section>
 
-          {/* Active Case Study Details */}
-          <div className="lg:col-span-2">
-            {caseStudies.map((study, index) => (
-              <div
-                key={study.company}
-                id={`case-study-${index}`}
-                className={`transition-all duration-300 ${
-                  activeIndex === index
-                    ? "opacity-100 animate-fade-in-up"
-                    : "hidden"
-                }`}
-              >
-                <article className="glass-effect gradient-border rounded-lg p-8 space-y-8">
-                  {/* Header */}
+      <section className="section">
+        <div className="site-container">
+          <div className="section-heading">
+            <div>
+              <p className="eyebrow">01 / BUSINESS CHALLENGE</p>
+              <h2>
+                Connecting customer activity
+                <br />
+                <span className="muted-text">
+                  with business visibility.
+                </span>
+              </h2>
+            </div>
+
+            <p className="section-description">
+              The operating environment required a clearer way
+              to manage customer workflows, coordinate service
+              activities, and organize reporting information
+              for business decision-making.
+            </p>
+          </div>
+
+          <div className="cta-panel">
+            <p className="eyebrow">THE PROJECT FOCUS</p>
+            <h2>
+              A structured CRM
+              <br />
+              <span className="gradient-text">
+                built around the workflow.
+              </span>
+            </h2>
+
+            <p>
+              The work focused on designing CRM processes,
+              mapping customer activity, organizing service
+              workflows, and developing reporting frameworks.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section className="section">
+        <div className="site-container">
+          <div className="section-heading">
+            <div>
+              <p className="eyebrow">02 / SOLUTION AREAS</p>
+              <h2>
+                Better customer processes.
+                <br />
+                <span className="muted-text">
+                  Clearer operational reporting.
+                </span>
+              </h2>
+            </div>
+
+            <p className="section-description">
+              My work combined CRM architecture, customer
+              lifecycle mapping, service process design,
+              reporting structures, and automation planning.
+            </p>
+          </div>
+
+          <div className="services-grid">
+            {focusAreas.map((area, index) => {
+              const Icon = area.icon
+
+              return (
+                <article
+                  key={area.title}
+                  className="service-card"
+                >
+                  <div className="service-card-top">
+                    <span className="service-icon">
+                      <Icon size={22} aria-hidden="true" />
+                    </span>
+                    <span className="service-number">
+                      {String(index + 1).padStart(2, "0")}
+                    </span>
+                  </div>
+
                   <div>
-                    <h3 className="text-3xl font-bold text-foreground mb-2">
-                      {study.company}
-                    </h3>
-
-                    <p className="text-primary font-semibold mb-3">
-                      {study.role}
-                    </p>
-
-                    <p className="text-muted-foreground italic">
-                      {study.positioning}
-                    </p>
-                  </div>
-
-                  {/* Business Challenge */}
-                  <div className="border-t border-border pt-6">
-                    <h4 className="text-lg font-bold text-foreground mb-3 flex items-center gap-2">
-                      <span
-                        className="inline-block w-2 h-2 bg-primary rounded-full"
-                        aria-hidden="true"
-                      />
-                      Business Challenge
-                    </h4>
-
-                    <p className="text-muted-foreground leading-relaxed">
-                      {study.challenge}
-                    </p>
-                  </div>
-
-                  {/* Solution */}
-                  <div className="border-t border-border pt-6">
-                    <h4 className="text-lg font-bold text-foreground mb-3 flex items-center gap-2">
-                      <span
-                        className="inline-block w-2 h-2 bg-primary rounded-full"
-                        aria-hidden="true"
-                      />
-                      Solution Designed
-                    </h4>
-
-                    <p className="text-muted-foreground leading-relaxed">
-                      {study.solution}
-                    </p>
-                  </div>
-
-                  {/* Systems Used */}
-                  <div className="border-t border-border/30 pt-6">
-                    <h4 className="text-lg font-bold text-foreground mb-3 flex items-center gap-2">
-                      <span
-                        className="inline-block w-2 h-2 bg-gradient-to-r from-primary to-accent rounded-full"
-                        aria-hidden="true"
-                      />
-                      Systems &amp; Technologies
-                    </h4>
-
-                    <div className="flex flex-wrap gap-2">
-                      {study.systemsUsed.map((tech) => (
-                        <span
-                          key={tech}
-                          className="px-3 py-1 bg-primary/20 text-accent text-xs rounded-full font-medium border border-primary/30 hover:border-primary/60 transition"
-                        >
-                          {tech}
-                        </span>
-                      ))}
-                    </div>
-                  </div>
-
-                  {/* Operational Coordination */}
-                  <div className="border-t border-border pt-6">
-                    <h4 className="text-lg font-bold text-foreground mb-3 flex items-center gap-2">
-                      <span
-                        className="inline-block w-2 h-2 bg-primary rounded-full"
-                        aria-hidden="true"
-                      />
-                      Operational Coordination &amp; Process Management
-                    </h4>
-
-                    <p className="text-muted-foreground leading-relaxed">
-                      {study.operationalCoordination ?? study.automationLogic}
-                    </p>
-                  </div>
-
-                  {/* Outcomes */}
-                  <div className="border-t border-border pt-6">
-                    <h4 className="text-lg font-bold text-foreground mb-3 flex items-center gap-2">
-                      <span
-                        className="inline-block w-2 h-2 bg-primary rounded-full"
-                        aria-hidden="true"
-                      />
-                      Business Outcomes
-                    </h4>
-
-                    <p className="text-muted-foreground leading-relaxed">
-                      {study.outcome}
-                    </p>
-                  </div>
-
-                  {/* Responsibilities */}
-                  <div className="border-t border-border pt-6">
-                    <h4 className="text-lg font-bold text-foreground mb-4">
-                      Key Responsibilities
-                    </h4>
-
-                    <ul className="space-y-2">
-                      {study.responsibilities.map((responsibility) => (
-                        <li
-                          key={responsibility}
-                          className="text-muted-foreground text-sm flex gap-3"
-                        >
-                          <span className="text-primary font-bold mt-1">
-                            →
-                          </span>
-
-                          <span>{responsibility}</span>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-
-                  {/* Dedicated Case Study Link */}
-                  <div className="border-t border-border pt-6">
-                    <Link
-                      href={study.href}
-                      className="inline-flex items-center gap-2 text-primary font-semibold hover:text-accent transition-colors"
-                      aria-label={`View the full ${study.company} case study`}
-                    >
-                      View full case study
-                      <ArrowUpRight size={17} aria-hidden="true" />
-                    </Link>
+                    <h3>{area.title}</h3>
+                    <p>{area.description}</p>
                   </div>
                 </article>
+              )
+            })}
+          </div>
+        </div>
+      </section>
+
+      <section className="section">
+        <div className="site-container">
+          <div className="section-heading">
+            <div>
+              <p className="eyebrow">03 / WORK PERFORMED</p>
+              <h2>
+                From CRM planning
+                <br />
+                <span className="muted-text">
+                  to reporting architecture.
+                </span>
+              </h2>
+            </div>
+
+            <p className="section-description">
+              Responsibilities included process mapping,
+              CRM design, reporting framework development,
+              customer service workflows, and documentation.
+            </p>
+          </div>
+
+          <div className="scope-grid">
+            {responsibilities.map((item) => (
+              <div key={item} className="scope-item">
+                <Check size={16} aria-hidden="true" />
+                <span>{item}</span>
               </div>
             ))}
           </div>
         </div>
-      </div>
-    </section>
+      </section>
+
+      <section className="section">
+        <div className="site-container">
+          <div className="section-heading">
+            <div>
+              <p className="eyebrow">04 / PROJECT OUTCOMES</p>
+              <h2>
+                A stronger foundation
+                <br />
+                <span className="muted-text">
+                  for CRM-driven operations.
+                </span>
+              </h2>
+            </div>
+
+            <p className="section-description">
+              The work established clearer CRM and reporting
+              structures to support customer process management
+              and operational visibility. Confidential details
+              and client-specific metrics are omitted.
+            </p>
+          </div>
+
+          <div className="scope-grid">
+            {outcomes.map((outcome) => (
+              <div key={outcome} className="scope-item">
+                <Check size={16} aria-hidden="true" />
+                <span>{outcome}</span>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="section">
+        <div className="site-container">
+          <div className="section-heading">
+            <div>
+              <p className="eyebrow">05 / RELATED SERVICES</p>
+              <h2>
+                Design systems
+                <br />
+                <span className="muted-text">
+                  around business decisions.
+                </span>
+              </h2>
+            </div>
+
+            <div>
+              <p className="section-description">
+                Explore how CRM implementation and reporting
+                services can support more organized operations.
+              </p>
+
+              <div className="hero-actions">
+                <Link
+                  href="/services/crm-implementation"
+                  className="button"
+                >
+                  CRM implementation
+                  <ArrowUpRight
+                    size={18}
+                    aria-hidden="true"
+                  />
+                </Link>
+
+                <Link
+                  href="/services/reporting-analytics"
+                  className="button button-outline"
+                >
+                  Reporting &amp; analytics
+                  <ArrowUpRight
+                    size={18}
+                    aria-hidden="true"
+                  />
+                </Link>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="section">
+        <div className="site-container">
+          <div className="cta-panel">
+            <p className="eyebrow">WORK WITH VEGA</p>
+            <h2>
+              Need clearer CRM
+              <br />
+              <span className="gradient-text">
+                and reporting workflows?
+              </span>
+            </h2>
+
+            <p>
+              I help businesses design CRM structures,
+              organize customer workflows, and build
+              reporting frameworks around their operations.
+            </p>
+
+            <div className="hero-actions">
+              <Link href="/#contact" className="button">
+                Discuss your project
+                <ArrowUpRight size={18} aria-hidden="true" />
+              </Link>
+
+              <Link
+                href="/#case-studies"
+                className="button button-outline"
+              >
+                More case studies
+                <ArrowUpRight size={18} aria-hidden="true" />
+              </Link>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
   )
 }
