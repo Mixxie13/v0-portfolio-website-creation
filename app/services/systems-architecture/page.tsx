@@ -144,16 +144,16 @@ const helpWith = [
 
 const caseStudies = [
   {
-    company: "The Lucky Harvest",
+    title: "E-commerce & Inventory Integration",
     description:
-      "Connected operational systems involving Zoho CRM, Zoho Inventory, Zoho Flow, WooCommerce, Simpro, and Make.com across product, inventory, order, and workflow processes.",
-    href: "/case-studies/the-lucky-harvest",
+      "Systems integration planning for product data, inventory management, e-commerce operations, order workflows, and connected business applications.",
+    href: "/case-studies/ecommerce-inventory-integration",
   },
   {
-    company: "BlueCloudUSA",
+    title: "CRM & Customer Operations",
     description:
-      "Operational systems work spanning Zoho CRM, Zoho Projects, customer onboarding, compliance processes, documentation, and broader business operations.",
-    href: "/case-studies/bluecloudusa",
+      "CRM administration, customer onboarding, operational workflow coordination, process documentation, and business systems planning.",
+    href: "/case-studies/crm-customer-operations",
   },
 ]
 
@@ -498,12 +498,12 @@ export default function SystemsArchitecturePage() {
               <Link
                 href={study.href}
                 className="service-case-card"
-                key={study.company}
+                key={study.title}
               >
                 <div>
-                  <span className="service-card-label">CASE STUDY</span>
+                  <span className="service-card-label">ANONYMOUS CASE STUDY</span>
 
-                  <h3>{study.company}</h3>
+                  <h3>{study.title}</h3>
 
                   <p>{study.description}</p>
                 </div>
