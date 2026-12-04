@@ -144,16 +144,16 @@ const helpWith = [
 
 const caseStudies = [
   {
-    company: "We Clear Junk",
+    title: "CRM Architecture & Business Reporting",
     description:
-      "Zoho CRM implementation work involving reporting dashboards, financial reporting frameworks, customer lifecycle visibility, service processes, and operational reporting.",
-    href: "/case-studies/we-clear-junk",
+      "CRM architecture, customer lifecycle reporting, service workflows, KPI frameworks, and operational reporting design.",
+    href: "/case-studies/crm-business-reporting",
   },
   {
-    company: "The Lucky Harvest",
+    title: "E-commerce & Inventory Integration",
     description:
-      "Connected product, inventory, order, and operational systems work involving Zoho Inventory, WooCommerce, automation, and centralized information management.",
-    href: "/case-studies/the-lucky-harvest",
+      "Product data, inventory and order workflows, connected operational systems, and structured information management.",
+    href: "/case-studies/ecommerce-inventory-integration",
   },
 ]
 
@@ -484,12 +484,12 @@ export default function ReportingAnalyticsPage() {
               <Link
                 href={study.href}
                 className="service-case-card"
-                key={study.company}
+                key={study.title}
               >
                 <div>
-                  <span className="service-card-label">CASE STUDY</span>
+                  <span className="service-card-label">ANONYMOUS CASE STUDY</span>
 
-                  <h3>{study.company}</h3>
+                  <h3>{study.title}</h3>
 
                   <p>{study.description}</p>
                 </div>
