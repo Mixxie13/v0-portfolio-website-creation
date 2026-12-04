@@ -126,16 +126,16 @@ const scope = [
 
 const caseStudies = [
   {
-    company: "The Lucky Harvest",
+    title: "E-commerce & Inventory Integration",
     description:
-      "Connected WooCommerce, Zoho Inventory, CRM, automation, and operational workflows to support product and order information across business systems.",
-    href: "/case-studies/the-lucky-harvest",
+      "An anonymous project example covering e-commerce product data, inventory workflows, integration planning, and coordination between business systems.",
+    href: "/case-studies/ecommerce-inventory-integration",
   },
   {
-    company: "We Clear Junk",
+    title: "CRM Architecture & Business Reporting",
     description:
-      "CRM, customer service, reporting, and automation planning across Zoho CRM, Zoho Desk, Make.com, Zoho Flow, and related operational workflows.",
-    href: "/case-studies/we-clear-junk",
+      "An anonymous project example covering CRM architecture, customer service workflows, reporting frameworks, and automation planning.",
+    href: "/case-studies/crm-business-reporting",
   },
 ]
 
@@ -460,14 +460,14 @@ export default function SystemsIntegrationPage() {
           <div className="service-case-grid">
             {caseStudies.map((study) => (
               <Link
-                key={study.company}
+                key={study.title}
                 href={study.href}
                 className="service-case-card"
               >
                 <div>
-                  <span className="service-card-label">CASE STUDY</span>
+                  <span className="service-card-label">ANONYMOUS CASE STUDY</span>
 
-                  <h3>{study.company}</h3>
+                  <h3>{study.title}</h3>
 
                   <p>{study.description}</p>
                 </div>
