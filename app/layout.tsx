@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   },
 
   description:
-    "Vega Morada is a CRM specialist and business automation consultant helping businesses implement CRM systems, automate workflows, integrate applications, improve reporting, and streamline operations.",
+    "Vega Morada works across HubSpot administration, marketing operations, B2B outreach, CRM automation, systems integration, and AI-assisted development.",
 
   authors: [
     {

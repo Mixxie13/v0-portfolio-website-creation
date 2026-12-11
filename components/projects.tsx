@@ -61,6 +61,34 @@ export function Projects() {
           </p>
         </div>
 
+        <article className="technology-card mb-10" aria-labelledby="sourcing-project">
+          <h3 id="sourcing-project">AI-assisted contact sourcing</h3>
+          <p className="mb-4 text-sm leading-relaxed text-muted-foreground">
+            I designed and operated a contact sourcing system for marketing and
+            sales teams. I defined the business rules, configured integrations,
+            coordinated AI agents, and reviewed AI-generated code and outputs
+            against those rules.
+          </p>
+          <dl className="grid gap-4 text-sm leading-relaxed sm:grid-cols-2">
+            <div>
+              <dt className="font-semibold">Research and verification</dt>
+              <dd className="text-muted-foreground">Check existing HubSpot identities before using paid discovery. Research employers and brand ownership through official sources, qualify prospects by role, find work emails with Apollo.io and Hunter.io, and verify them independently with NeverBounce.</dd>
+            </div>
+            <div>
+              <dt className="font-semibold">Audience preparation</dt>
+              <dd className="text-muted-foreground">Enforce duplicate, suppression, historical outreach, and verification checks. Generate review workbooks and CSVs for HubSpot imports and prepare LinkedIn audiences for Dripify.</dd>
+            </div>
+            <div>
+              <dt className="font-semibold">Data and operating costs</dt>
+              <dd className="text-muted-foreground">Maintain a persistent contact database with versioned backups and recovery procedures. Track provider credits, reuse verified records, and monitor research coverage and quality.</dd>
+            </div>
+            <div>
+              <dt className="font-semibold">Implementation and maintenance</dt>
+              <dd className="text-muted-foreground">Coordinate GitHub and Render deployments, Google Drive workbooks, version-controlled architecture and SOPs, integration troubleshooting, and regression checks. Use Claude, Claude Code, OpenAI Codex, and ChatGPT for assisted implementation and review.</dd>
+            </div>
+          </dl>
+        </article>
+
         <div
           className="project-filters"
           role="group"

@@ -2,6 +2,7 @@
 "use client"
 
 import Link from "next/link"
+import { marketingCaseStudies } from "@/lib/marketing-case-studies"
 import { useState } from "react"
 import { ArrowUpRight } from "lucide-react"
 
@@ -135,6 +136,19 @@ export function Experience() {
             process automation, and operational transformation.
             Client identities have been omitted for privacy.
           </p>
+        </div>
+
+        <div className="service-platform-grid mb-12">
+          {marketingCaseStudies.map((study) => (
+            <Link key={study.slug} href={`/case-studies/${study.slug}`} className="service-case-card">
+              <div>
+                <span className="service-card-label">{study.status}</span>
+                <h3>{study.title}</h3>
+                <p>{study.summary}</p>
+              </div>
+              <ArrowUpRight size={18} aria-hidden="true" />
+            </Link>
+          ))}
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-12">

@@ -35,11 +35,10 @@ export function Hero() {
             </h1>
 
             <p className="hero-description">
-              Connected systems. Smarter operations. I help businesses
-              implement and optimize CRM systems, automate repetitive
-              workflows, and connect their tools using Zoho CRM, HubSpot,
-              Pipedrive, GoHighLevel, Make.com, n8n, Zapier, APIs, and custom
-              integrations.
+              I administer HubSpot and other CRM platforms, build marketing
+              and sales workflows, and connect business systems. My work spans
+              CRM data quality, B2B outreach, customer onboarding, reporting,
+              and AI-assisted implementation.
             </p>
 
             <div className="hero-actions">

@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next"
+import { marketingCaseStudies } from "@/lib/marketing-case-studies"
 
 const siteUrl = "https://work-with-vega.vercel.app"
 
@@ -10,6 +11,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       priority: 1,
     },
+
+    ...marketingCaseStudies.map(({ slug }) => ({
+      url: `${siteUrl}/case-studies/${slug}`,
+    })),
 
     // Service pages
     {
