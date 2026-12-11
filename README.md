@@ -9,12 +9,12 @@ A Next.js portfolio refreshed with a dark navy technical theme, subtle grid, blu
 - AI Content Repurposing Engine explicitly uses Zapier in its tags and implementation description.
 - Testimonials are not displayed.
 - All 23 projects from the supplied old portfolio are included: Zoho (7), n8n (5), Make.com (8), Zapier (3), with an All filter.
-- Company names display as We Clear Junk and The Lucky Harvest, without acronyms.
+- Client case studies use anonymous titles and routes.
 - Introduction says “From CRMs to AI automation”.
 - API Orchestration Workflows and AI Operations Automation were removed at the owner's request.
 - Tools use four category cards. Added HubSpot, Pipedrive, GoHighLevel, WordPress, and LinkedIn Sales Navigator. Removed Lucidspark.
 - The hours card displays 3.6 hrs and “Average saved / worker / week”, without a visible research note or source link at the owner's request. This number comes from self-reported automation savings in Slack’s 2023 survey, not measured client results; the underlying source is documented in `automation-time-savings-research.md`.
-- 19 project screenshots are bundled locally in `public/projects`. The old WooCommerce Product Variant Updates screenshot URL returns 404; its project details remain included with a styled illustration instead.
+- Project cards use workflow illustrations to protect client confidentiality.
 
 ## Run locally
 
