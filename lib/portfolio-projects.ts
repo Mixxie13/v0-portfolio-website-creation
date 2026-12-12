@@ -271,4 +271,18 @@ export const categories: Category[] = [
       },
     ],
   },
+  {
+    label: "Hermes",
+    blurb: "Hands-on setup and configuration of a Hermes-based AI agent.",
+    projects: [
+      {
+        title: "Hermes AI Agent Setup",
+        description: "Set up and configured an AI agent using Hermes.",
+        details:
+          "My contribution focused on the hands-on setup of the agent in Hermes. This project showcases AI agent configuration.",
+        tags: ["Hermes", "AI Agents", "Agent Configuration"],
+        image: null,
+      },
+    ],
+  },
 ]

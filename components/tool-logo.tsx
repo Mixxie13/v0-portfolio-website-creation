@@ -1,5 +1,5 @@
 import Image from "next/image"
-import { Boxes, ClipboardList, Code2, ContactRound, Plug, Sheet, Webhook, Workflow } from "lucide-react"
+import { Bot, Boxes, ClipboardList, Code2, ContactRound, Plug, Sheet, Webhook, Workflow } from "lucide-react"
 
 const toolLogos = [
   ["hubspot", "HubSpot"],
@@ -23,6 +23,7 @@ const toolLogos = [
 ] as const
 
 const workflowIcons = {
+  "Hermes": Bot,
   "Zoho CRM": ContactRound,
   "Zoho Inventory": Boxes,
   "Zoho Projects": ClipboardList,

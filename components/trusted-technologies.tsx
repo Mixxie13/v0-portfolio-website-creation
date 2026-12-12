@@ -42,7 +42,7 @@ const expertise = [
     title: "AI & Process Development",
     icon: Sparkles,
     details: [
-      "AI-assisted development, agent coordination, prompt design, and version-controlled SOPs",
+      "AI-assisted development, agent setup with Hermes, prompt design, and version-controlled SOPs",
       "Implementation oversight, quality gates, and regression testing",
     ],
   },
