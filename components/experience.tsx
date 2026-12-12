@@ -1,5 +1,6 @@
 import Link from "next/link"
 import { ArrowUpRight } from "lucide-react"
+import { operationsCaseStudies } from "@/lib/operations-case-studies"
 import { marketingCaseStudies } from "@/lib/marketing-case-studies"
 
 const caseStudies = [
@@ -10,27 +11,7 @@ const caseStudies = [
     tags: study.tools,
     href: `/case-studies/${study.slug}`,
   })),
-  {
-    title: "CRM & Customer Operations",
-    label: "CRM administration",
-    summary: "Managed customer records and onboarding, coordinated account handoffs, and documented recurring operational processes.",
-    tags: ["CRM Administration", "Customer Onboarding", "Account Management", "SOPs"],
-    href: "/case-studies/crm-customer-operations",
-  },
-  {
-    title: "E-commerce & Inventory Integration",
-    label: "Systems integration",
-    summary: "Mapped how product, inventory, and order data moves between systems and designed workflows to keep records aligned.",
-    tags: ["Zoho", "WooCommerce", "Make.com", "Inventory Management"],
-    href: "/case-studies/ecommerce-inventory-integration",
-  },
-  {
-    title: "CRM Architecture & Business Reporting",
-    label: "CRM design and analytics",
-    summary: "Designed CRM and service workflows and planned KPI reporting around customer activity, tickets, and day-to-day operations.",
-    tags: ["Zoho Flow", "Make.com", "Service Workflows", "KPI Reporting"],
-    href: "/case-studies/crm-business-reporting",
-  },
+  ...operationsCaseStudies,
 ]
 
 export function Experience() {

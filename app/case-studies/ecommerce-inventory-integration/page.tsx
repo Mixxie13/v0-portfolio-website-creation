@@ -1,20 +1,9 @@
-
 import type { Metadata } from "next"
-import Link from "next/link"
-import {
-  ArrowLeft,
-  ArrowUpRight,
-  Check,
-  Database,
-  GitBranch,
-  Network,
-  Package,
-  RefreshCw,
-  Workflow,
-} from "lucide-react"
+import { CaseStudyDetail } from "@/components/case-study-detail"
+import { inventoryIntegration as card } from "@/lib/operations-case-studies"
 
 const siteUrl = "https://work-with-vega.vercel.app"
-const pagePath = "/case-studies/ecommerce-inventory-integration"
+const pagePath = card.href
 const pageUrl = `${siteUrl}${pagePath}`
 
 export const metadata: Metadata = {
@@ -47,49 +36,32 @@ const solutionAreas = [
     title: "Inventory workflow design",
     description:
       "Designed inventory and product management workflows around operational requirements.",
-    icon: Package,
   },
   {
     title: "Product data coordination",
     description:
       "Developed an approach for keeping product information more consistent between connected systems.",
-    icon: RefreshCw,
   },
   {
     title: "Workflow automation",
     description:
       "Structured automation scenarios to reduce repetitive manual steps in product and operational processes.",
-    icon: Workflow,
   },
   {
     title: "Centralized operations",
     description:
       "Organized product and order management processes to support more consistent daily operations.",
-    icon: Database,
   },
   {
     title: "Process documentation",
     description:
       "Created workflow maps, operational procedures, and supporting documentation.",
-    icon: GitBranch,
   },
   {
     title: "Systems integration",
     description:
       "Planned connected workflows between e-commerce, inventory, and operational applications.",
-    icon: Network,
   },
-]
-
-const responsibilities = [
-  "Designed inventory and product management workflows",
-  "Developed a product data synchronization strategy",
-  "Structured workflow automation scenarios",
-  "Mapped product and order processes",
-  "Created operational process documentation",
-  "Supported data organization and reporting structures",
-  "Coordinated connected system workflows",
-  "Designed repeatable operational procedures",
 ]
 
 const outcomes = [
@@ -118,301 +90,35 @@ const caseStudySchema = {
   },
 }
 
-export default function EcommerceInventoryIntegrationPage() {
+export default function OperationsCaseStudyPage() {
   return (
-    <main>
+    <>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
-          __html: JSON.stringify(caseStudySchema).replace(
-            /</g,
-            "\\u003c"
-          ),
+          __html: JSON.stringify(caseStudySchema).replace(/</g, "\\u003c"),
         }}
       />
-
-      <section className="section">
-        <div className="site-container">
-          <Link href="/#case-studies" className="back-link">
-            <ArrowLeft size={16} aria-hidden="true" />
-            Back to case studies
-          </Link>
-
-          <div className="service-page-hero">
-            <div>
-              <p className="eyebrow">
-                ANONYMOUS CASE STUDY · INTEGRATION · OPERATIONS
-              </p>
-
-              <h1>
-                E-commerce &amp;
-                <br />
-                <span className="gradient-text">
-                  Inventory Integration.
-                </span>
-              </h1>
-            </div>
-
-            <div>
-              <p className="service-page-intro">
-                A project example focused on inventory workflows,
-                product data coordination, business systems
-                integration, and operational process design.
-                Client-identifying information has been omitted.
-              </p>
-
-              <div className="service-skills">
-                <span>Inventory Systems</span>
-                <span>E-commerce</span>
-                <span>Data Synchronization</span>
-                <span>Workflow Automation</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section className="section">
-        <div className="site-container">
-          <div className="section-heading">
-            <div>
-              <p className="eyebrow">01 / BUSINESS CHALLENGE</p>
-              <h2>
-                Product information
-                <br />
-                <span className="muted-text">
-                  across disconnected systems.
-                </span>
-              </h2>
-            </div>
-
-            <p className="section-description">
-              Product and order processes required coordination
-              between e-commerce, inventory, and operational tools.
-              The challenge was to create more consistent information
-              flows and reduce manual process friction.
-            </p>
-          </div>
-
-          <div className="cta-panel">
-            <p className="eyebrow">THE PROJECT FOCUS</p>
-            <h2>
-              Connected product data.
-              <br />
-              <span className="gradient-text">
-                More structured operations.
-              </span>
-            </h2>
-
-            <p>
-              The work focused on organizing product information,
-              designing synchronization processes, and creating
-              repeatable workflows across the operating environment.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <section className="section">
-        <div className="site-container">
-          <div className="section-heading">
-            <div>
-              <p className="eyebrow">02 / SOLUTION AREAS</p>
-              <h2>
-                Design the workflows
-                <br />
-                <span className="muted-text">
-                  around connected data.
-                </span>
-              </h2>
-            </div>
-
-            <p className="section-description">
-              My work covered inventory process design,
-              product data synchronization planning,
-              automation scenarios, and operational
-              workflow documentation.
-            </p>
-          </div>
-
-          <div className="services-grid">
-            {solutionAreas.map((area, index) => {
-              const Icon = area.icon
-
-              return (
-                <article
-                  key={area.title}
-                  className="service-card"
-                >
-                  <div className="service-card-top">
-                    <span className="service-icon">
-                      <Icon size={22} aria-hidden="true" />
-                    </span>
-                    <span className="service-number">
-                      {String(index + 1).padStart(2, "0")}
-                    </span>
-                  </div>
-
-                  <div>
-                    <h3>{area.title}</h3>
-                    <p>{area.description}</p>
-                  </div>
-                </article>
-              )
-            })}
-          </div>
-        </div>
-      </section>
-
-      <section className="section">
-        <div className="site-container">
-          <div className="section-heading">
-            <div>
-              <p className="eyebrow">03 / IMPLEMENTATION APPROACH</p>
-              <h2>
-                From process mapping
-                <br />
-                <span className="muted-text">
-                  to connected workflows.
-                </span>
-              </h2>
-            </div>
-
-            <p className="section-description">
-              The project involved examining how product data,
-              inventory information, and operational activities
-              moved between systems, then designing processes
-              to make those connections clearer.
-            </p>
-          </div>
-
-          <div className="scope-grid">
-            {responsibilities.map((item) => (
-              <div key={item} className="scope-item">
-                <Check size={16} aria-hidden="true" />
-                <span>{item}</span>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="section">
-        <div className="site-container">
-          <div className="section-heading">
-            <div>
-              <p className="eyebrow">04 / PROJECT OUTCOMES</p>
-              <h2>
-                More consistent data.
-                <br />
-                <span className="muted-text">
-                  More repeatable processes.
-                </span>
-              </h2>
-            </div>
-
-            <p className="section-description">
-              The work supported improved product data
-              coordination, reduced manual process effort,
-              and a more structured operational foundation.
-              Specific client details and metrics are omitted.
-            </p>
-          </div>
-
-          <div className="scope-grid">
-            {outcomes.map((outcome) => (
-              <div key={outcome} className="scope-item">
-                <Check size={16} aria-hidden="true" />
-                <span>{outcome}</span>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="section">
-        <div className="site-container">
-          <div className="section-heading">
-            <div>
-              <p className="eyebrow">05 / RELATED SERVICES</p>
-              <h2>
-                Connecting systems
-                <br />
-                <span className="muted-text">
-                  around real workflows.
-                </span>
-              </h2>
-            </div>
-
-            <div>
-              <p className="section-description">
-                Explore how I approach integration,
-                automation, and business process design.
-              </p>
-
-              <div className="hero-actions">
-                <Link
-                  href="/services/systems-integration"
-                  className="button"
-                >
-                  Systems integration
-                  <ArrowUpRight
-                    size={18}
-                    aria-hidden="true"
-                  />
-                </Link>
-
-                <Link
-                  href="/services/business-process-automation"
-                  className="button button-outline"
-                >
-                  Process automation
-                  <ArrowUpRight
-                    size={18}
-                    aria-hidden="true"
-                  />
-                </Link>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section className="section">
-        <div className="site-container">
-          <div className="cta-panel">
-            <p className="eyebrow">WORK WITH VEGA</p>
-            <h2>
-              Need better connections
-              <br />
-              <span className="gradient-text">
-                between your systems?
-              </span>
-            </h2>
-
-            <p>
-              I help businesses design integrations,
-              automate workflows, and organize the movement
-              of information between their tools.
-            </p>
-
-            <div className="hero-actions">
-              <Link href="/#contact" className="button">
-                Discuss your project
-                <ArrowUpRight size={18} aria-hidden="true" />
-              </Link>
-
-              <Link
-                href="/#case-studies"
-                className="button button-outline"
-              >
-                More case studies
-                <ArrowUpRight size={18} aria-hidden="true" />
-              </Link>
-            </div>
-          </div>
-        </div>
-      </section>
-    </main>
+      <CaseStudyDetail study={{
+        title: card.title,
+        status: card.label,
+        summary: card.summary,
+        tools: card.tags,
+        challenge: "Product and order information moved between e-commerce, inventory, and operational tools. Repetitive manual steps made it harder to keep information consistent.",
+        role: "I mapped product and order processes, designed synchronization and automation workflows, and documented how connected systems should support daily work and reporting.",
+        flowTitle: "Integration approach",
+        flow: [
+          ["Map product and order data", "Trace how product, inventory, and order records move between applications and identify where information needs to stay aligned."],
+          ["Design synchronization workflows", "Define how connected applications should exchange updates and where automation can replace repetitive manual steps."],
+          ["Document the operating process", "Create workflow maps and procedures for routine inventory and order handling, including how the team organizes data for reporting."],
+        ],
+        highlights: solutionAreas.map(({ title, description }) => [title, description]),
+        outcome: outcomes,
+        relatedServices: [
+          ["Systems integration", "/services/systems-integration"],
+          ["Process automation", "/services/business-process-automation"],
+        ],
+      }} />
+    </>
   )
 }
