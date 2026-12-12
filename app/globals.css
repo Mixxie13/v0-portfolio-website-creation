@@ -1666,19 +1666,6 @@ h2 {
   transform: scale(1.025);
 }
 
-.project-image-label {
-  position: absolute;
-  left: 15px;
-  bottom: 14px;
-  padding: 7px 9px;
-  background: #081221de;
-  border: 1px solid #819ab744;
-  border-radius: 3px;
-  color: #c1e3f0;
-  font: 8px var(--font-mono);
-  letter-spacing: 0.08em;
-}
-
 .project-content {
   padding: 25px;
 }
@@ -2069,6 +2056,10 @@ h2 {
 .tool-logo {
   flex-shrink: 0;
   object-fit: contain;
+}
+
+.workflow-tool-icon {
+  color: var(--accent);
 }
 
 .technology-bullet {

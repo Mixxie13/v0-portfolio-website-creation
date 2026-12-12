@@ -14,7 +14,7 @@ A Next.js portfolio refreshed with a dark navy technical theme, subtle grid, blu
 - API Orchestration Workflows and AI Operations Automation were removed at the owner's request.
 - Tools use four category cards. Added HubSpot, Pipedrive, GoHighLevel, WordPress, and LinkedIn Sales Navigator. Removed Lucidspark.
 - The hours card displays 3.6 hrs and “Average saved / worker / week”, without a visible research note or source link at the owner's request. This number comes from self-reported automation savings in Slack’s 2023 survey, not measured client results; the underlying source is documented in `automation-time-savings-research.md`.
-- Project cards use workflow illustrations to protect client confidentiality.
+- Project cards use reviewed screenshots with client-identifying details masked, and illustrated covers where screenshots are unavailable.
 
 ## Run locally
 

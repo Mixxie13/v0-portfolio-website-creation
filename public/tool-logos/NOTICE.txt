@@ -1,3 +1,7 @@
 Brand icons from Simple Icons v14.15.0 (CC0-1.0), with fills adjusted for dark backgrounds.
 Source: https://github.com/simple-icons/simple-icons/tree/14.15.0/icons
 Brand names and marks belong to their respective owners.
+
+Pipedrive and LinkedIn illustrations are from the Iconify Logos collection (SVG Logos).
+HighLevel and Freshdesk marks are from the n8n integration node assets.
+Microsoft 365 and Zoho Desk marks are from Dashboard Icons (homarr-labs).

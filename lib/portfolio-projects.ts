@@ -25,7 +25,7 @@ export const categories: Category[] = [
         details:
           "Designed Zoho Flow automations for contact, quote, moving, and quick-booking forms. The flows route submissions into the right CRM and Desk records, create supporting sheet entries, and keep the customer journey moving without manual re-entry.",
         tags: ["Zoho Flow", "Zoho CRM", "Zoho Desk", "Zoho Sheet"],
-        image: null,
+        image: "/projects/zoho-flow-website-forms.png",
       },
       {
         title: "Zoho CRM Leads Workspace",
@@ -34,7 +34,7 @@ export const categories: Category[] = [
         details:
           "Organized Zoho CRM lead records with custom views, booking fields, contact information, service details, tags, and ownership data so teams can qualify and act on enquiries consistently.",
         tags: ["Zoho CRM", "Leads", "CRM Operations", "Data Management"],
-        image: null,
+        image: "/projects/zoho-crm-leads-workspace.png",
       },
       {
         title: "Zoho CRM Analytics Dashboard",
@@ -43,7 +43,7 @@ export const categories: Category[] = [
         details:
           "Created a management dashboard with KPI cards and visual reports for monthly enquiry trends, source performance, team performance, booking outcomes, pipeline, and booking value.",
         tags: ["Zoho CRM", "Analytics", "Dashboards", "Reporting"],
-        image: null,
+        image: "/projects/zoho-crm-analytics-dashboard.png",
       },
       {
         title: "Zoho CRM Reports Library",
@@ -52,7 +52,7 @@ export const categories: Category[] = [
         details:
           "Structured CRM reports that turn operational records into clear performance views, including revenue by sector, monthly booking value, lead volume, source performance, and booking conversion.",
         tags: ["Zoho CRM", "Reports", "Business Intelligence", "Performance"],
-        image: null,
+        image: "/projects/zoho-crm-reports-library.png",
       },
       {
         title: "Webform Initial Desk Acknowledgement",
@@ -61,7 +61,7 @@ export const categories: Category[] = [
         details:
           "Built a live Zoho Flow with CRM triggers, decision logic, delays, lead lookups, and a Desk email reply. The workflow sends an automated acknowledgement while keeping the ticket and lead context connected for the team.",
         tags: ["Zoho Flow", "Zoho Desk", "Zoho CRM", "Customer Support"],
-        image: null,
+        image: "/projects/webform-initial-desk-acknowledgement.png",
       },
       {
         title: "Inbound Bookings Ticket Workflow",
@@ -70,7 +70,7 @@ export const categories: Category[] = [
         details:
           "Configured booking and ticket information layouts for the Inbound Bookings Team, including journey type, service type, postcode, contact details, CRM IDs, subject, and description fields.",
         tags: ["Zoho Desk", "Ticketing", "CRM Operations", "Bookings"],
-        image: null,
+        image: "/projects/inbound-bookings-ticket-workflow.png",
       },
       {
         title: "Zoho Flow Execution Monitoring",
@@ -79,7 +79,7 @@ export const categories: Category[] = [
         details:
           "Used Zoho Flow summary reporting to track execution volume and success across the last seven days, making it easier to identify failed executions, review automation activity, and validate workflow performance.",
         tags: ["Zoho Flow", "Reporting", "Monitoring", "Automation"],
-        image: null,
+        image: "/projects/zoho-flow-execution-monitoring.png",
       },
     ],
   },
@@ -96,7 +96,7 @@ export const categories: Category[] = [
         details:
           "Built an AI agent integrated with Facebook Messenger using prompt engineering to qualify leads, answer common questions, and route more complex enquiries to human agents.",
         tags: ["n8n", "AI", "Facebook", "Customer Service", "Chatbot"],
-        image: null,
+        image: "/projects/workflow-06.png",
       },
       {
         title: "Jobs Scraper + Resume Optimizer",
@@ -105,7 +105,7 @@ export const categories: Category[] = [
         details:
           "Created an automation that scrapes job postings, extracts relevant requirements, and uses AI to tailor resume content around the requirements identified in each job listing.",
         tags: ["n8n", "AI", "Web Scraping", "Automation"],
-        image: null,
+        image: "/projects/workflow-07.png",
       },
       {
         title: "AI Appointment Setter",
@@ -149,7 +149,7 @@ export const categories: Category[] = [
         details:
           "Built a Make.com scenario to categorize and organize email attachments into Google Drive folders based on file type, sender, and date.",
         tags: ["Make.com", "Gmail", "Google Drive", "Workflow Automation"],
-        image: null,
+        image: "/projects/workflow-04.png",
       },
       {
         title: "Xero to Asana Financial Workflow",
@@ -158,7 +158,7 @@ export const categories: Category[] = [
         details:
           "Created a Make.com integration between Xero and Asana to automatically create project tasks from financial transactions, connecting financial information with project accounting and expense-tracking workflows.",
         tags: ["Make.com", "Xero", "Asana", "Finance"],
-        image: null,
+        image: "/projects/workflow-05.png",
       },
       {
         title: "Zoho to WooCommerce Product Creation",
@@ -167,7 +167,7 @@ export const categories: Category[] = [
         details:
           "Built a Make.com scenario that watches Zoho Inventory, searches WooCommerce products, aggregates data, routes existing and new SKU paths, and creates products when needed.",
         tags: ["Make.com", "Zoho Inventory", "WooCommerce", "Product Sync"],
-        image: null,
+        image: "/projects/zoho-to-woocommerce-product-creation.png",
       },
       {
         title: "WooCommerce Product ID Backfill",
@@ -181,7 +181,7 @@ export const categories: Category[] = [
           "Zoho Inventory",
           "Data Reconciliation",
         ],
-        image: null,
+        image: "/projects/woocommerce-product-id-backfill.png",
       },
       {
         title: "Product Reconciliation and Variant Sync",
@@ -190,7 +190,7 @@ export const categories: Category[] = [
         details:
           "Designed a Make.com scenario with routers, iterators, JSON parsing, aggregation, and conditional paths to synchronize product records and variants between systems.",
         tags: ["Make.com", "Zoho Inventory", "WooCommerce", "Variants"],
-        image: null,
+        image: "/projects/product-reconciliation-and-variant-sync.png",
       },
       {
         title: "WooCommerce Orders to Zoho Sales Orders",
@@ -204,7 +204,7 @@ export const categories: Category[] = [
           "Zoho Inventory",
           "Order Automation",
         ],
-        image: null,
+        image: "/projects/woocommerce-orders-to-zoho-sales-orders.png",
       },
       {
         title: "WooCommerce Product Variant Updates",
@@ -232,7 +232,7 @@ export const categories: Category[] = [
           "Zoho Inventory",
           "Variant Automation",
         ],
-        image: null,
+        image: "/projects/product-creation-with-variant-support.png",
       },
     ],
   },
@@ -249,7 +249,7 @@ export const categories: Category[] = [
         details:
           "Developed a Zapier-based AI automation that takes blog posts and other long-form content and generates adapted versions for LinkedIn, Instagram, Twitter, and Facebook.",
         tags: ["Zapier", "AI", "Content Creation", "Automation"],
-        image: null,
+        image: "/projects/workflow-03.png",
       },
       {
         title: "Asana CRM Lead Engagement Workflow",
@@ -258,7 +258,7 @@ export const categories: Category[] = [
         details:
           "Implemented a Zapier integration connecting CRM data with Asana, automating task creation, notifications, and follow-up reminders to support consistent lead follow-up.",
         tags: ["Zapier", "Asana", "CRM", "Lead Management"],
-        image: null,
+        image: "/projects/workflow-01.png",
       },
       {
         title: "Automated Lead Enrichment System",
@@ -267,7 +267,7 @@ export const categories: Category[] = [
         details:
           "Created a Zapier API workflow that automatically enriches lead profiles with additional data, supporting more complete lead records and more informed outreach.",
         tags: ["Zapier", "API", "Lead Gen", "Data Processing"],
-        image: null,
+        image: "/projects/workflow-02.png",
       },
     ],
   },

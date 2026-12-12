@@ -146,12 +146,9 @@ export function Projects() {
                       alt={`${project.title} workflow screenshot`}
                       fill
                       sizes="(max-width: 767px) 100vw, 50vw"
-                      className="object-cover"
+                      className="object-contain"
                     />
 
-                    <span className="project-image-label">
-                      WORKFLOW / {String(index + 1).padStart(2, '0')}
-                    </span>
                   </div>
                 ) : (
                   <div
