@@ -31,39 +31,6 @@ export const metadata: Metadata = {
   },
 }
 
-const solutionAreas = [
-  {
-    title: "Inventory workflow design",
-    description:
-      "Designed inventory and product management workflows around operational requirements.",
-  },
-  {
-    title: "Product data coordination",
-    description:
-      "Developed an approach for keeping product information more consistent between connected systems.",
-  },
-  {
-    title: "Workflow automation",
-    description:
-      "Structured automation scenarios to reduce repetitive manual steps in product and operational processes.",
-  },
-  {
-    title: "Centralized operations",
-    description:
-      "Organized product and order management processes to support more consistent daily operations.",
-  },
-  {
-    title: "Process documentation",
-    description:
-      "Created workflow maps, operational procedures, and supporting documentation.",
-  },
-  {
-    title: "Systems integration",
-    description:
-      "Planned connected workflows between e-commerce, inventory, and operational applications.",
-  },
-]
-
 const outcomes = [
   "More consistent product data management",
   "Reduced reliance on repetitive manual entry",
@@ -104,15 +71,49 @@ export default function OperationsCaseStudyPage() {
         status: card.label,
         summary: card.summary,
         tools: card.tags,
-        challenge: "Product and order information moved between e-commerce, inventory, and operational tools. Repetitive manual steps made it harder to keep information consistent.",
-        role: "I mapped product and order processes, designed synchronization and automation workflows, and documented how connected systems should support daily work and reporting.",
+        challenge: "The storefront, inventory system, and operational tools each needed different views of the same products and orders. Re-entering information made it harder to keep product records consistent and determine which order details downstream teams needed, particularly when products had multiple variants.",
+        role: "I designed workflows around WooCommerce and Zoho Inventory, including product synchronization, variant handling, and order handoffs. I structured automation scenarios in Make.com and Zoho Flow, mapped product information to jobs in Simpro, and wrote procedures for maintaining the connected processes.",
         flowTitle: "Integration approach",
         flow: [
-          ["Map product and order data", "Trace how product, inventory, and order records move between applications and identify where information needs to stay aligned."],
-          ["Design synchronization workflows", "Define how connected applications should exchange updates and where automation can replace repetitive manual steps."],
-          ["Document the operating process", "Create workflow maps and procedures for routine inventory and order handling, including how the team organizes data for reporting."],
+          [
+            "Trace product and order records",
+            "Map how product records, variants, inventory information, and orders move through the storefront and operational systems. Identify where people had to re-enter information or reconcile records.",
+          ],
+          [
+            "Design the inventory structure",
+            "Organize product and variant records in Zoho Inventory around the information needed for inventory management. Define how those records relate to the products shown in WooCommerce.",
+          ],
+          [
+            "Match records before syncing",
+            "Use existing product and variant identifiers to match records across systems. Account for missing mappings so a follow-up update can reach the right item.",
+          ],
+          [
+            "Plan synchronization and automation",
+            "Define how WooCommerce and Zoho should exchange product updates. Use Make.com and Zoho Flow for the workflow scenarios that carry information between the applications.",
+          ],
+          [
+            "Connect orders to downstream work",
+            "Map what the inventory and operations teams need from an incoming order. Include product-to-job mapping in Simpro so the operational workflow has the relevant item information.",
+          ],
+          [
+            "Document daily operations",
+            "Write procedures for routine product updates, inventory work, and order handling. Document the relationships between the records so the team can investigate discrepancies and maintain consistent reporting.",
+          ],
         ],
-        highlights: solutionAreas.map(({ title, description }) => [title, description]),
+        highlights: [
+          [
+            "Product and variant synchronization",
+            "The design covered product creation, variant updates, and reconciliation. Matching the corresponding records was critical to keeping edits attached to the intended product across WooCommerce and Zoho Inventory.",
+          ],
+          [
+            "Order and job coordination",
+            "I mapped which product and order information should move downstream and where teams needed to take over. Simpro product-to-job mapping helped define how item data would be used in operational work.",
+          ],
+          [
+            "Automation and maintenance",
+            "I organized Make.com and Zoho Flow scenarios around repeatable product and order activities. Process maps and written procedures recorded which system handled each part of the workflow and how the team would review discrepancies.",
+          ],
+        ],
         outcome: outcomes,
         relatedServices: [
           ["Systems integration", "/services/systems-integration"],

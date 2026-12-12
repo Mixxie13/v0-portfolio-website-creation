@@ -30,39 +30,6 @@ export const metadata: Metadata = {
   },
 }
 
-const capabilities = [
-  {
-    title: "CRM administration",
-    description:
-      "Supported the organization of customer information, account activity, and follow-up processes within CRM workflows.",
-  },
-  {
-    title: "Customer onboarding",
-    description:
-      "Coordinated onboarding activities, customer communication, account setup, and operational handoffs.",
-  },
-  {
-    title: "Operational workflows",
-    description:
-      "Structured recurring activities so teams could manage responsibilities and customer processes more consistently.",
-  },
-  {
-    title: "Process coordination",
-    description:
-      "Supported administrative and compliance-related workflows, including documentation and follow-up tracking.",
-  },
-  {
-    title: "Documentation",
-    description:
-      "Developed standard operating procedures and process documentation for repeatable operational tasks.",
-  },
-  {
-    title: "Systems support",
-    description:
-      "Assisted with planning and coordination for business systems and operational technology initiatives.",
-  },
-]
-
 const outcomes = [
   "Clearer customer onboarding workflows",
   "More consistent operational documentation",
@@ -102,15 +69,49 @@ export default function OperationsCaseStudyPage() {
         status: card.label,
         summary: card.summary,
         tools: card.tags,
-        challenge: "Customer onboarding, account changes, and follow-ups involved multiple handoffs. The team needed consistent procedures and clear ownership for recurring work.",
-        role: "I maintained CRM records, coordinated customers and internal teams, supported billing and compliance-related administration, and documented how the work moved between people and systems.",
+        challenge: "New customer accounts moved through setup, verification, billing, and follow-up, with different teams responsible for each part. When the next action was unclear, someone had to reconstruct the account history before responding to the customer. A payment-method migration added another set of customer communications and verification tasks to coordinate.",
+        role: "I used Zoho CRM to maintain account context and Zoho Projects to coordinate operational work. My responsibilities covered onboarding and activation, customer communications, billing inquiries, migration support, and administrative tracking. I documented recurring procedures so colleagues could pick up the work and know what to do next.",
         flowTitle: "Customer operations workflow",
         flow: [
-          ["Maintain customer records", "Organize contact and account activity in the CRM so the team can track responsibilities and follow-ups."],
-          ["Coordinate onboarding and handoffs", "Communicate with customers, support account setup, and coordinate the next steps with the people responsible."],
-          ["Document recurring work", "Write procedures for routine tasks and capture follow-up responsibilities so work can be repeated consistently."],
+          [
+            "Establish the customer record",
+            "Organize customer and account information in Zoho CRM. Keep the contact history and outstanding follow-ups available to the people handling the account.",
+          ],
+          [
+            "Coordinate account setup",
+            "Guide customers through the information and verification needed for setup. Keep track of missing items and coordinate the internal handoff before activation.",
+          ],
+          [
+            "Assign work and track handoffs",
+            "Use Zoho Projects to track operational tasks that extend beyond the CRM record. Keep the next action visible when an issue moves between teams.",
+          ],
+          [
+            "Support the payments transition",
+            "Coordinate communications and verification for the ACH migration. Investigate billing questions and follow up on outstanding customer actions with the appropriate team.",
+          ],
+          [
+            "Track exceptions and submissions",
+            "Record the state of administrative and compliance-related submissions, including revisions or approvals still pending. Coordinate escalations when a customer or vendor issue needs input from another team.",
+          ],
+          [
+            "Document repeatable procedures",
+            "Turn recurring onboarding, billing, and follow-up activities into written procedures. Capture what information is needed at each handoff and where colleagues can check progress.",
+          ],
         ],
-        highlights: capabilities.map(({ title, description }) => [title, description]),
+        highlights: [
+          [
+            "CRM records and task ownership",
+            "Zoho CRM held the account history, while Zoho Projects provided a place to coordinate operational tasks. That division let the team follow the customer’s situation and see which work still needed an owner.",
+          ],
+          [
+            "Customer communication and billing support",
+            "I coordinated customer updates through onboarding and the payment-method transition. For billing inquiries, I gathered the account context, brought in the relevant team, and kept the follow-up visible.",
+          ],
+          [
+            "Documentation and systems planning",
+            "I wrote procedures for recurring operations and supported planning for voice automation. The documentation captured the steps and handoffs the team needed to understand before deciding which parts to automate.",
+          ],
+        ],
         outcome: outcomes,
         relatedServices: [
           ["CRM implementation", "/services/crm-implementation"],
