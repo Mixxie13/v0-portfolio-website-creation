@@ -1096,6 +1096,7 @@ h2 {
   background: #102530;
   border: 1px solid #294556;
   border-radius: 6px;
+  gap: 7px;
   color: #8fc2d2;
   font: 9px/1.5 var(--font-mono);
   letter-spacing: 0.02em;
@@ -1740,6 +1741,22 @@ h2 {
   color: #58a6bc;
 }
 
+.project-cover-logo {
+  display: grid;
+  place-items: center;
+  width: 70px;
+  height: 70px;
+  flex: 0 0 70px;
+  border: 1px solid #29485b;
+  border-radius: 16px;
+  background: #102232;
+  box-shadow: 0 8px 24px #0003;
+}
+
+.project-cover-logo .tool-logo + .project-cover-fallback {
+  display: none;
+}
+
 .project-placeholder span {
   font: 9px var(--font-mono);
   letter-spacing: 0.06em;
@@ -1819,6 +1836,7 @@ h2 {
 .project-tag {
   display: inline-flex;
   align-items: center;
+  gap: 6px;
   width: fit-content;
   min-height: 28px;
   padding: 5px 9px;
@@ -1988,9 +2006,8 @@ h2 {
   border-radius: 12px;
 }
 
-.technology-card h3 {
-  min-height: 58px;
-  margin-bottom: 22px;
+.technology-card h4 {
+  margin-bottom: 18px;
   font-size: 19px;
   font-weight: 700;
   line-height: 1.5;
@@ -2010,6 +2027,48 @@ h2 {
   color: #9eb2c3;
   font-size: 13px;
   line-height: 1.7;
+}
+
+.technology-group-heading {
+  margin-bottom: 16px;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.platform-card {
+  background: linear-gradient(145deg, #102232, #080f1d 75%);
+}
+
+.platform-card ul {
+  gap: 12px;
+}
+
+.platform-card li {
+  align-items: center;
+}
+
+.platform-logo-slot {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  flex: 0 0 32px;
+  border: 1px solid #29485b;
+  border-radius: 8px;
+  background: #0a1523;
+}
+
+.platform-logo-slot:empty::after {
+  width: 5px;
+  height: 5px;
+  background: var(--accent);
+  border-radius: 50%;
+  content: "";
+}
+
+.tool-logo {
+  flex-shrink: 0;
+  object-fit: contain;
 }
 
 .technology-bullet {
@@ -2049,7 +2108,7 @@ h2 {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .technology-card h3 {
+  .technology-card h4 {
     min-height: auto;
   }
 
@@ -2659,7 +2718,7 @@ h2 {
     padding: 26px;
   }
 
-  .technology-card h3 {
+  .technology-card h4 {
     margin-bottom: 20px;
     font-size: 20px;
   }

@@ -1,6 +1,10 @@
+import { BarChart3, Database, GitBranch, Mail, Sparkles, Workflow } from "lucide-react"
+import { ToolLogo } from "@/components/tool-logo"
+
 const expertise = [
   {
     title: "CRM & Marketing Operations",
+    icon: Database,
     details: [
       "HubSpot Marketing Hub, Sales Hub, and Content Hub Professional",
       "Contact, company, and deal management, lifecycle stages, pipelines, and brand-level associations",
@@ -10,6 +14,7 @@ const expertise = [
   },
   {
     title: "Marketing Automation",
+    icon: Workflow,
     details: [
       "HubSpot workflow enrollment and re-enrollment, deal automation, conditional branches, and delays",
       "Payment and form-triggered onboarding, marketing emails, internal notifications, and task assignment",
@@ -18,6 +23,7 @@ const expertise = [
   },
   {
     title: "Email Marketing & Lead Generation",
+    icon: Mail,
     details: [
       "B2B campaign planning, audience segmentation, and coordination with LinkedIn prospecting",
       "Personalized sequences, follow-ups, templates, tokens, business-day schedules, and meeting booking",
@@ -26,6 +32,7 @@ const expertise = [
   },
   {
     title: "Technical Integrations",
+    icon: GitBranch,
     details: [
       "APIs, webhooks, workflow debugging, and cloud deployment coordination",
       "Netlify hosting, GitHub version control, and Render deployment workflows",
@@ -33,6 +40,7 @@ const expertise = [
   },
   {
     title: "AI & Process Development",
+    icon: Sparkles,
     details: [
       "AI-assisted development, agent coordination, prompt design, and version-controlled SOPs",
       "Implementation oversight, quality gates, and regression testing",
@@ -40,6 +48,7 @@ const expertise = [
   },
   {
     title: "Analytics & Reporting",
+    icon: BarChart3,
     details: [
       "HubSpot dashboards for enrollment, delivery, engagement, replies, and meetings",
       "Lead sourcing, verification, data quality, campaign coverage, and credit utilization reporting",
@@ -74,20 +83,40 @@ export function TrustedTechnologies() {
         <div className="technologies-heading">
           <h2 id="technologies-heading">Skills &amp; Technologies</h2>
         </div>
-        <div className="service-capability-grid">
-          {expertise.map(({ title, details }) => (
-            <article className="technology-card" key={title}>
-              <h3>{title}</h3>
-              <ul>{details.map((detail) => <li key={detail}><span aria-hidden="true" className="technology-bullet" /><span>{detail}</span></li>)}</ul>
+        <h3 className="technology-group-heading">Platforms</h3>
+        <div className="technology-card-grid">
+          {technologies.map(({ title, tools }) => (
+            <article className="technology-card platform-card" key={title}>
+              <h4>{title}</h4>
+              <ul>
+                {tools.map((tool) => (
+                  <li key={tool}>
+                    <span className="platform-logo-slot" aria-hidden="true">
+                      <ToolLogo tool={tool} size={20} />
+                    </span>
+                    {tool}
+                  </li>
+                ))}
+              </ul>
             </article>
           ))}
         </div>
-        <h3 className="mt-10 mb-4 text-xl font-semibold">Platforms I work with</h3>
-        <div className="technology-card-grid">
-          {technologies.map(category => (
-            <article className="technology-card" key={category.title}>
-              <h3>{category.title}</h3>
-              <ul>{category.tools.map(tool => <li key={tool}><span aria-hidden="true" className="technology-bullet" /><span>{tool}</span></li>)}</ul>
+        <h3 className="technology-group-heading mt-12">Expertise</h3>
+        <div className="service-capability-grid">
+          {expertise.map(({ title, icon: Icon, details }) => (
+            <article className="technology-card" key={title}>
+              <span className="service-detail-icon mb-4">
+                <Icon size={21} aria-hidden="true" />
+              </span>
+              <h4>{title}</h4>
+              <ul>
+                {details.map((detail) => (
+                  <li key={detail}>
+                    <span aria-hidden="true" className="technology-bullet" />
+                    {detail}
+                  </li>
+                ))}
+              </ul>
             </article>
           ))}
         </div>

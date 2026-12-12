@@ -1,4 +1,5 @@
 import Link from "next/link"
+import { ToolLogo } from "@/components/tool-logo"
 import { ArrowUpRight } from "lucide-react"
 import { operationsCaseStudies } from "@/lib/operations-case-studies"
 import { marketingCaseStudies } from "@/lib/marketing-case-studies"
@@ -48,7 +49,10 @@ export function Experience() {
                 <p>{summary}</p>
                 <ul className="project-tags" aria-label="Tools and workflows">
                   {tags.map((tag) => (
-                    <li className="project-tag" key={tag}>{tag}</li>
+                    <li className="project-tag" key={tag}>
+                      <ToolLogo tool={tag} size={13} />
+                      {tag}
+                    </li>
                   ))}
                 </ul>
               </div>

@@ -2,6 +2,7 @@
 
 import { useState } from 'react'
 import Image from 'next/image'
+import { ToolLogo } from '@/components/tool-logo'
 import { ArrowDownRight, ChevronDown, Workflow } from 'lucide-react'
 import { categories } from '@/lib/portfolio-projects'
 
@@ -157,13 +158,11 @@ export function Projects() {
                     className="project-placeholder"
                     aria-hidden="true"
                   >
-                    <Workflow size={40} strokeWidth={1} />
-
-                    <span>
-                      {project.tags[0]} / WORKFLOW{' '}
-                      {String(index + 1).padStart(2, '0')}
-                    </span>
-
+                    <div className="project-cover-logo">
+                      <ToolLogo tool={project.tags[0]} size={42} />
+                      <Workflow className="project-cover-fallback" size={34} strokeWidth={1.25} />
+                    </div>
+                    <span>{project.tags[0]}</span>
                     <ArrowDownRight size={24} />
                   </div>
                 )}

@@ -1,4 +1,5 @@
 import Link from "next/link"
+import { ToolLogo } from "@/components/tool-logo"
 import { ArrowLeft } from "lucide-react"
 
 type CaseStudy = {
@@ -32,7 +33,11 @@ export function CaseStudyDetail({ study }: { study: CaseStudy }) {
             <div className="service-hero-copy">
               <p>{study.summary}</p>
               <ul className="service-platform-tags" aria-label="Tools and workflows">
-                {study.tools.map((tool) => <li key={tool}><span>{tool}</span></li>)}
+                {study.tools.map((tool) => (
+                  <li key={tool}>
+                    <span><ToolLogo tool={tool} />{tool}</span>
+                  </li>
+                ))}
               </ul>
             </div>
           </div>
