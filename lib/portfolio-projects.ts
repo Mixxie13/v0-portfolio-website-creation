@@ -273,14 +273,14 @@ export const categories: Category[] = [
   },
   {
     label: "Hermes",
-    blurb: "Hands-on setup and configuration of a Hermes-based AI agent.",
+    blurb: "AI agent setup, procedure review, and offline regression testing.",
     projects: [
       {
         title: "Hermes AI Agent Setup",
-        description: "Set up and configured an AI agent using Hermes.",
+        description: "Configured Hermes to audit an existing contact-sourcing workflow and verify that its code ran unchanged offline.",
         details:
-          "My contribution focused on the hands-on setup of the agent in Hermes. This project showcases AI agent configuration.",
-        tags: ["Hermes", "AI Agents", "Agent Configuration"],
+          "Using Hermes, I reviewed six branches, ten pull request revisions, and 29 commits. The audit traced six revisions of the standard operating procedure and documented two policy questions for review before live use. With network access disabled, all 346 baseline tests and all 366 tests on a separate, unmerged pilot passed. The audit used zero paid credits and made no changes to connected systems. Live production operation remains unverified.",
+        tags: ["Hermes", "AI Agents", "Workflow Audit", "Offline Testing"],
         image: null,
       },
     ],
