@@ -281,7 +281,7 @@ export const categories: Category[] = [
         details:
           "My contribution focused on the hands-on setup of the agent in Hermes. This project showcases AI agent configuration.",
         tags: ["Hermes", "AI Agents", "Agent Configuration"],
-        image: null,
+        image: "/projects/hermes-audit-redacted.png",
       },
     ],
   },
