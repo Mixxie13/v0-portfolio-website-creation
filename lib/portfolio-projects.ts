@@ -25,7 +25,8 @@ export const categories: Category[] = [
         details:
           "The workflow branches when a contact is unenrolled. Replies are routed for manual classification, and both replies and sequence errors generate an internal notification, a task, and record associations. A booked meeting triggers an internal notification. A fallback path handles unmatched outcomes.",
         tags: ["HubSpot Sales Hub", "Sales Sequences", "Task Automation"],
-        image: "/projects/hubspot-outreach-workflow.png",
+        image: "/projects/hubspot-outreach-editor.png",
+        fullImage: "/projects/hubspot-outreach-editor-full.png",
       },
       {
         title: "HubSpot Payment and Onboarding",
@@ -34,7 +35,8 @@ export const categories: Category[] = [
         details:
           "The post-payment workflow sends a welcome email with Form A and waits two days. It then checks whether Form A was submitted. Completed submissions exit the workflow, while incomplete submissions receive an onboarding reminder.",
         tags: ["HubSpot Marketing Hub", "Customer Onboarding", "Email Automation"],
-        image: "/projects/hubspot-onboarding-workflow.png",
+        image: "/projects/hubspot-onboarding-editor.png",
+        fullImage: "/projects/hubspot-onboarding-editor-full.png",
       },
       {
         title: "HubSpot Monthly Campaign Responses",
