@@ -34,7 +34,7 @@ export const categories: Category[] = [
         details:
           "Organized Zoho CRM lead records with custom views, booking fields, contact information, service details, tags, and ownership data so teams can qualify and act on enquiries consistently.",
         tags: ["Zoho CRM", "Leads", "CRM Operations", "Data Management"],
-        image: "/projects/zoho-crm-leads-workspace.png",
+        image: "/projects/zoho-crm-leads-workspace-public.png",
       },
       {
         title: "Zoho CRM Analytics Dashboard",
@@ -43,7 +43,7 @@ export const categories: Category[] = [
         details:
           "Created a management dashboard with KPI cards and visual reports for monthly enquiry trends, source performance, team performance, booking outcomes, pipeline, and booking value.",
         tags: ["Zoho CRM", "Analytics", "Dashboards", "Reporting"],
-        image: "/projects/zoho-crm-analytics-dashboard.png",
+        image: "/projects/zoho-crm-analytics-dashboard-public.png",
       },
       {
         title: "Zoho CRM Reports Library",
@@ -52,7 +52,7 @@ export const categories: Category[] = [
         details:
           "Structured CRM reports that turn operational records into clear performance views, including revenue by sector, monthly booking value, lead volume, source performance, and booking conversion.",
         tags: ["Zoho CRM", "Reports", "Business Intelligence", "Performance"],
-        image: "/projects/zoho-crm-reports-library.png",
+        image: "/projects/zoho-crm-reports-library-public.png",
       },
       {
         title: "Webform Initial Desk Acknowledgement",
