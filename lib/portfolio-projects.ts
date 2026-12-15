@@ -42,7 +42,7 @@ export const categories: Category[] = [
         details:
           "A Form B submission enrolls the contact. The workflow checks whether a campaign ID is present. The team receives one notification to verify a linked response and a different notification to review a response with a missing ID.",
         tags: ["HubSpot Marketing Hub", "HubSpot Forms", "Campaign Tracking"],
-        image: "/projects/hubspot-response-workflow.png",
+        image: "/projects/hubspot-response-crop.png",
       },
     ],
   },
