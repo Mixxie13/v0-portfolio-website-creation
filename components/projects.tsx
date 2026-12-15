@@ -3,7 +3,7 @@
 import { useState } from 'react'
 import Image from 'next/image'
 import { ToolLogo } from '@/components/tool-logo'
-import { ArrowDownRight, ChevronDown, Workflow } from 'lucide-react'
+import { ArrowDownRight, ArrowUpRight, ChevronDown, Workflow } from 'lucide-react'
 import { categories } from '@/lib/portfolio-projects'
 
 export function Projects() {
@@ -184,6 +184,19 @@ export function Projects() {
                   </button>
 
                   <p>{project.description}</p>
+
+                  {project.fullImage && (
+                    <a
+                      href={project.fullImage}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="mt-3 inline-flex items-center gap-1 text-sm text-accent hover:underline"
+                      aria-label={`View full image for ${project.title} (opens in a new tab)`}
+                    >
+                      View full image
+                      <ArrowUpRight size={14} aria-hidden="true" />
+                    </a>
+                  )}
 
                   <div
                     id={detailsId}

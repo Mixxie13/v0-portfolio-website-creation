@@ -4,6 +4,7 @@ export type Project = {
   details: string
   tags: string[]
   image: string | null
+  fullImage?: string
 }
 
 type Category = {
@@ -130,6 +131,7 @@ export const categories: Category[] = [
           "Built an AI agent integrated with Facebook Messenger using prompt engineering to qualify leads, answer common questions, and route more complex enquiries to human agents.",
         tags: ["n8n", "AI", "Facebook", "Customer Service", "Chatbot"],
         image: "/projects/workflow-06.png",
+        fullImage: "/projects/workflow-06-full.png",
       },
       {
         title: "Jobs Scraper + Resume Optimizer",
@@ -183,6 +185,7 @@ export const categories: Category[] = [
           "Built a Make.com scenario to categorize and organize email attachments into Google Drive folders based on file type, sender, and date.",
         tags: ["Make.com", "Gmail", "Google Drive", "Workflow Automation"],
         image: "/projects/workflow-04.png",
+        fullImage: "/projects/workflow-04-full.png",
       },
       {
         title: "Xero to Asana Financial Workflow",
@@ -192,6 +195,7 @@ export const categories: Category[] = [
           "Created a Make.com integration between Xero and Asana to automatically create project tasks from financial transactions, connecting financial information with project accounting and expense-tracking workflows.",
         tags: ["Make.com", "Xero", "Asana", "Finance"],
         image: "/projects/workflow-05.png",
+        fullImage: "/projects/workflow-05-full.png",
       },
       {
         title: "Zoho to WooCommerce Product Creation",
