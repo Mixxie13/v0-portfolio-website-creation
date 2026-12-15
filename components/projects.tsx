@@ -143,7 +143,7 @@ export function Projects() {
                   <div className="project-image">
                     <Image
                       src={project.image}
-                      alt={`${project.title} workflow screenshot`}
+                      alt={`${project.title} workflow`}
                       fill
                       sizes="(max-width: 767px) 100vw, 50vw"
                       className="object-contain"

@@ -14,6 +14,39 @@ type Category = {
 
 export const categories: Category[] = [
   {
+    label: "HubSpot",
+    blurb: "Workflows for sales outreach, customer onboarding, and monthly campaign responses.",
+    projects: [
+      {
+        title: "HubSpot Sequence Exit Routing",
+        description:
+          "Route replies, booked meetings, and errors when a contact leaves a sales sequence.",
+        details:
+          "The workflow branches when a contact is unenrolled. Replies are routed for manual classification, and both replies and sequence errors generate an internal notification, a task, and record associations. A booked meeting triggers an internal notification. A fallback path handles unmatched outcomes.",
+        tags: ["HubSpot Sales Hub", "Sales Sequences", "Task Automation"],
+        image: "/projects/hubspot-outreach-workflow.png",
+      },
+      {
+        title: "HubSpot Payment and Onboarding",
+        description:
+          "Send the welcome email and follow up when the onboarding form is still missing after two days.",
+        details:
+          "The post-payment workflow sends a welcome email with Form A and waits two days. It then checks whether Form A was submitted. Completed submissions exit the workflow, while incomplete submissions receive an onboarding reminder.",
+        tags: ["HubSpot Marketing Hub", "Customer Onboarding", "Email Automation"],
+        image: "/projects/hubspot-onboarding-workflow.png",
+      },
+      {
+        title: "HubSpot Monthly Campaign Responses",
+        description:
+          "Check that each monthly response includes a campaign ID and route it for internal review.",
+        details:
+          "A Form B submission enrolls the contact. The workflow checks whether a campaign ID is present. The team receives one notification to verify a linked response and a different notification to review a response with a missing ID.",
+        tags: ["HubSpot Marketing Hub", "HubSpot Forms", "Campaign Tracking"],
+        image: "/projects/hubspot-response-workflow.png",
+      },
+    ],
+  },
+  {
     label: "Zoho",
     blurb:
       "All Zoho CRM, Desk, Flow, and Sheet implementations in one place, from lead intake to customer resolution",
