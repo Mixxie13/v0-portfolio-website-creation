@@ -4,7 +4,7 @@ import { useState } from 'react'
 import Image from 'next/image'
 import Link from 'next/link'
 import { ToolLogo } from '@/components/tool-logo'
-import { ArrowDownRight, ArrowUpRight, ChevronDown, Workflow } from 'lucide-react'
+import { ArrowRight, ArrowUpRight, ChevronDown, Workflow } from 'lucide-react'
 import { categories } from '@/lib/portfolio-projects'
 
 export function Projects() {
@@ -121,51 +121,50 @@ export function Projects() {
                   isExpanded ? 'project-active' : ''
                 }`}
               >
-                {project.image && project.companionImage ? (
-                  <div className="project-image grid grid-cols-2 gap-1">
-                    <div className="relative min-w-0 overflow-hidden bg-[#f5efe6]">
-                      <Image
-                        src={project.image}
-                        alt={project.imageAlt ?? project.title}
-                        fill
-                        sizes="(max-width: 767px) 50vw, 25vw"
-                        className="object-cover"
-                        style={{ objectPosition: "top" }}
-                      />
+                {project.image ? (
+                  <div className="project-image project-image--screenshots">
+                    <div className="project-image-frames">
+                      <div className="project-image-frame">
+                        <Image
+                          src={project.image}
+                          alt={project.imageAlt ?? `${project.title} workflow`}
+                          fill
+                          sizes={project.companionImage ? '(max-width: 767px) 45vw, 255px' : '(max-width: 767px) 92vw, 540px'}
+                          className="object-contain"
+                        />
+                        {project.companionImage && <span className="project-image-caption" aria-hidden="true">Form</span>}
+                      </div>
+                      {project.companionImage && (
+                        <div className="project-image-frame">
+                          <Image
+                            src={project.companionImage.src}
+                            alt={project.companionImage.alt}
+                            fill
+                            sizes="(max-width: 767px) 45vw, 255px"
+                            className="object-contain"
+                          />
+                          <span className="project-image-caption" aria-hidden="true">Thank-you page</span>
+                        </div>
+                      )}
                     </div>
-                    <div className="relative min-w-0 overflow-hidden bg-[#f5efe6]">
-                      <Image
-                        src={project.companionImage.src}
-                        alt={project.companionImage.alt}
-                        fill
-                        sizes="(max-width: 767px) 50vw, 25vw"
-                        className="object-cover"
-                        style={{ objectPosition: "top" }}
-                      />
-                    </div>
-                  </div>
-                ) : project.image ? (
-                  <div className="project-image">
-                    <Image
-                      src={project.image}
-                      alt={project.imageAlt ?? `${project.title} workflow`}
-                      fill
-                      sizes="(max-width: 767px) 100vw, 50vw"
-                      className="object-contain"
-                    />
-
                   </div>
                 ) : (
-                  <div
-                    className="project-placeholder"
-                    aria-hidden="true"
-                  >
-                    <div className="project-cover-logo">
-                      <ToolLogo tool={project.tags[0]} size={42} />
-                      <Workflow className="project-cover-fallback" size={34} strokeWidth={1.25} />
+                  <div className="project-image project-image--diagram">
+                    <div className="project-diagram-header">
+                      <ToolLogo tool={project.tags[0]} size={18} />
+                      <span>{project.diagram ? 'Workflow diagram' : 'Project overview'}</span>
                     </div>
-                    <span>{project.tags[0]}</span>
-                    <ArrowDownRight size={24} />
+                    {project.diagram ? (
+                      <ol className="project-diagram-steps" aria-label={`Workflow diagram for ${project.title}`}>
+                        {project.diagram.map((step, stepIndex) => (
+                          <li key={step}>
+                            <span className="project-diagram-step-number" aria-hidden="true">0{stepIndex + 1}</span>
+                            <span>{step}</span>
+                            {stepIndex < project.diagram!.length - 1 && <ArrowRight size={12} aria-hidden="true" />}
+                          </li>
+                        ))}
+                      </ol>
+                    ) : <Workflow size={40} className="mx-auto" aria-hidden="true" />}
                   </div>
                 )}
 
