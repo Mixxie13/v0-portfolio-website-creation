@@ -147,7 +147,30 @@ export function Projects() {
                   isExpanded ? 'project-active' : ''
                 }`}
               >
-                {project.image ? (
+                {project.image && project.companionImage ? (
+                  <div className="project-image grid grid-cols-2 gap-1">
+                    <div className="relative min-w-0 overflow-hidden bg-[#f5efe6]">
+                      <Image
+                        src={project.image}
+                        alt={project.imageAlt ?? project.title}
+                        fill
+                        sizes="(max-width: 767px) 50vw, 25vw"
+                        className="object-cover"
+                        style={{ objectPosition: "top" }}
+                      />
+                    </div>
+                    <div className="relative min-w-0 overflow-hidden bg-[#f5efe6]">
+                      <Image
+                        src={project.companionImage.src}
+                        alt={project.companionImage.alt}
+                        fill
+                        sizes="(max-width: 767px) 50vw, 25vw"
+                        className="object-cover"
+                        style={{ objectPosition: "top" }}
+                      />
+                    </div>
+                  </div>
+                ) : project.image ? (
                   <div className="project-image">
                     <Image
                       src={project.image}
@@ -201,7 +224,20 @@ export function Projects() {
                       className="mt-3 inline-flex items-center gap-1 text-sm text-accent hover:underline"
                       aria-label={`View full image for ${project.title} (opens in a new tab)`}
                     >
-                      View full image
+                      {project.companionImage ? 'View full form' : 'View full image'}
+                      <ArrowUpRight size={14} aria-hidden="true" />
+                    </a>
+                  )}
+
+                  {project.companionImage && (
+                    <a
+                      href={project.companionImage.src}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="mt-3 ml-4 inline-flex items-center gap-1 text-sm text-accent hover:underline"
+                      aria-label="View full thank-you page (opens in a new tab)"
+                    >
+                      View thank-you page
                       <ArrowUpRight size={14} aria-hidden="true" />
                     </a>
                   )}
