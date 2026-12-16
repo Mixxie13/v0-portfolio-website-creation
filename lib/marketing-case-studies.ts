@@ -3,7 +3,7 @@ export const marketingCaseStudies = [
     slug: "brand-partnership-onboarding",
     title: "Brand Match & Partner Onboarding",
     status: "Implementation in progress",
-    summary: "Connecting an existing brand-matching quiz to HubSpot payments, onboarding, and monthly partnership campaigns.",
+    summary: "In a controlled test, a HubSpot payment triggered the welcome email automatically. A separate test confirmed that the onboarding form could be submitted. Later campaign stages are still being tested.",
     challenge: "The existing interactive quiz identifies potential brand partners. The next step is to connect those results to a paid, recurring partnership program and track each brand through onboarding and campaign decisions, including when multiple brands share a contact or parent company.",
     role: "I designed the post-quiz customer journey and am implementing the HubSpot integration. The quiz was already in place. I coordinate website ownership migration, Netlify hosting, and GitHub-based deployment planning with internal stakeholders and an external web development agency.",
     flowTitle: "Customer journey",
@@ -20,7 +20,7 @@ export const marketingCaseStudies = [
       ["Workflow implementation", "Configure payment and form triggers, conditional branches, delays, marketing emails, reminders, notifications, and task assignment. Define re-enrollment rules to prevent duplicate messages and review alternatives where subscription limits affect the design."],
       ["Quality assurance and handoff", "Prepare end-to-end tests for successful payments, missing forms, shared contacts, repeat events, acceptances, declines, and expired invitations. Use AI-assisted development for technical prototypes and review the implementation against the requirements."],
     ],
-    outcome: "A controlled test payment triggered the HubSpot welcome email, and the onboarding form was submitted successfully. Later steps of the monthly campaign cycle are still being tested. This does not establish live customer or renewal outcomes.",
+    outcome: "A controlled payment triggered the welcome email without a manual send. A separate test verified that the onboarding form could be submitted. These tests do not establish live customer or renewal outcomes.",
     tools: ["HubSpot Marketing Hub Professional", "HubSpot Sales Hub Professional", "HubSpot Content Hub Professional", "Netlify", "GitHub"],
   },
   {
