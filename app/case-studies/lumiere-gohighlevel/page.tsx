@@ -59,7 +59,7 @@ export default function LumiereGoHighLevelPage() {
     <CaseStudyDetail study={{
       title: card.title,
       status: card.label,
-      summary: card.summary,
+      summary: "A controlled test confirmed that the branded acknowledgment rendered in Gmail with the correct first-name greeting. This was a fictional demo, not a live client workflow.",
       tools: card.tags,
       challenge: "A new consultation inquiry needs prompt follow-up. A repeat inquiry needs the same care without creating a second active record. I used a fictional skincare studio to demonstrate both paths in one GoHighLevel account.",
       role: "I configured the CRM, designed the consultation form and its thank-you screen, built the intake workflow, and created a branded HTML acknowledgment. I kept the workflow in Draft and used only demo data.",
@@ -77,7 +77,7 @@ export default function LumiereGoHighLevelPage() {
         ["Native form with custom styling", "Native fields and submission handling stayed in HighLevel. A controlled form submission was recorded and the branded thank-you screen was checked."],
         ["Draft workflow safeguards", "I checked all four service branches, duplicate settings, and the assigned follow-up task. HighLevel reported zero validation errors; I did not run the full workflow or publish it."],
       ],
-      outcome: "The CRM, form, and draft workflow are ready to demonstrate. A separate confirmation-email test verified the layout and greeting in Gmail, but landed in Spam. Inbox placement remains unresolved. No live results or client revenue are claimed.",
+      outcome: "One separate Gmail test confirmed the branded layout and personalized greeting. The message landed in Spam, so inbox placement remains unresolved. The workflow stayed unpublished and was not run end to end.",
       relatedServices: [
         ["Project library", "/#projects"],
         ["CRM implementation", "/services/crm-implementation"],
