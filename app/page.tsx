@@ -17,10 +17,10 @@ export default function Home() {
 
       <main>
         <Hero />
-        <TrustedTechnologies />
-        <Services />
-        <About />
         <Experience />
+        <Services />
+        <TrustedTechnologies />
+        <About />
         <Projects />
         <WhyHireMe />
         <FAQ />
