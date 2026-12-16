@@ -27,28 +27,25 @@ export function Hero() {
             </p>
 
             <h1 id="hero-heading">
-              CRM Specialist &amp;
+              I fix messy CRMs and
               <br />
-              <span className="gradient-text">
-                Business Automation Consultant
-              </span>
+              <span className="gradient-text">automate the handoffs.</span>
             </h1>
 
             <p className="hero-description">
-              I administer HubSpot and other CRM platforms, build marketing
-              and sales workflows, and connect business systems. My work spans
-              CRM data quality, B2B outreach, customer onboarding, reporting,
-              and AI-assisted implementation.
+              I help sales and operations teams clean up customer data, take manual
+              steps out of follow-up and onboarding, and keep the tools they
+              already use in sync.
             </p>
 
             <div className="hero-actions">
               <a href="#contact" className="button">
-                Work with me
+                Talk about your project
                 <ArrowUpRight size={18} aria-hidden="true" />
               </a>
 
               <a href="#case-studies" className="button button-outline">
-                Explore my work
+                See selected work
                 <ArrowDown size={16} aria-hidden="true" />
               </a>
             </div>

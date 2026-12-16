@@ -1,10 +1,48 @@
 import Link from "next/link"
+import Image from "next/image"
 import { ToolLogo } from "@/components/tool-logo"
-import { ArrowUpRight } from "lucide-react"
+import { ArrowUpRight, ChevronDown } from "lucide-react"
 import { operationsCaseStudies } from "@/lib/operations-case-studies"
 import { marketingCaseStudies } from "@/lib/marketing-case-studies"
 
-const caseStudies = [
+type CaseCard = {
+  title: string
+  label: string
+  summary: string
+  tags: readonly string[]
+  href: string
+  thumbnail?: string
+}
+
+const featured: CaseCard[] = [
+  {
+    title: "Syncing inventory with an online store",
+    label: "Client work · Systems integration",
+    summary: "Set up Zoho Inventory as the source of truth. Verified that stock and price changes reached the matching WooCommerce products and variations.",
+    tags: ["Zoho Inventory", "Make.com", "WooCommerce"],
+    href: "/case-studies/ecommerce-inventory-integration",
+    thumbnail: "/projects/zoho-to-woocommerce-product-creation.png",
+  },
+  {
+    title: "Connecting payment to HubSpot onboarding",
+    label: "Client work · In progress",
+    summary: "Verified that a test payment triggered the welcome email and the onboarding form could be submitted. The later campaign stages are still being tested.",
+    tags: ["HubSpot", "Customer Onboarding", "Workflow Automation"],
+    href: "/case-studies/brand-partnership-onboarding",
+    thumbnail: "/projects/hubspot-onboarding-editor.png",
+  },
+  {
+    title: "Lumière: Consultation Intake in GoHighLevel",
+    label: "Portfolio demo · Fictional studio",
+    summary: "Built a branded inquiry form, a sales pipeline, and a draft workflow that routes repeat inquiries without creating another open opportunity.",
+    tags: ["GoHighLevel", "Lead Capture", "Workflow Automation"],
+    href: "/case-studies/lumiere-gohighlevel",
+    thumbnail: "/projects/lumiere-email.png",
+  },
+]
+
+const featuredHrefs = new Set(featured.map(({ href }) => href))
+const otherStudies: CaseCard[] = [
   ...marketingCaseStudies.map((study) => ({
     title: study.title,
     label: study.status,
@@ -13,56 +51,68 @@ const caseStudies = [
     href: `/case-studies/${study.slug}`,
   })),
   ...operationsCaseStudies,
-]
+].filter(({ href }) => !featuredHrefs.has(href))
+
+function CaseStudyCard({ title, label, summary, tags, href, thumbnail }: CaseCard) {
+  return (
+    <Link
+      href={href}
+      className="service-case-card focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent"
+    >
+      <div>
+        {thumbnail && (
+          <div className="relative mb-5 aspect-[16/9] overflow-hidden rounded-lg border border-border bg-muted">
+            <Image
+              src={thumbnail}
+              alt=""
+              fill
+              sizes="(max-width: 767px) 90vw, (max-width: 1023px) 44vw, 30vw"
+              className="object-contain"
+            />
+          </div>
+        )}
+        <span className="service-card-label">{label}</span>
+        <h3>{title}</h3>
+        <p>{summary}</p>
+        <ul className="project-tags" aria-label="Tools and workflows">
+          {tags.map((tag) => (
+            <li className="project-tag" key={tag}>
+              <ToolLogo tool={tag} size={13} />
+              {tag}
+            </li>
+          ))}
+        </ul>
+      </div>
+      <span className="service-card-link">
+        Read case study
+        <ArrowUpRight size={18} aria-hidden="true" />
+      </span>
+    </Link>
+  )
+}
 
 export function Experience() {
   return (
-    <section
-      id="case-studies"
-      className="section-space case-studies-section"
-      aria-labelledby="case-studies-heading"
-    >
+    <section id="case-studies" className="section-space case-studies-section" aria-labelledby="case-studies-heading">
       <div className="site-container">
-        <div className="text-center mb-16">
-          <h2
-            id="case-studies-heading"
-            className="text-4xl md:text-5xl font-bold text-foreground mb-4"
-          >
-            Case studies
-          </h2>
-          <p className="text-muted-foreground text-lg max-w-2xl mx-auto text-balance">
-            Selected work across CRM, automation, systems integration, and reporting.
-            Client identities are withheld for confidentiality.
-          </p>
+        <div className="section-heading">
+          <div>
+            <p className="eyebrow">SELECTED WORK</p>
+            <h2 id="case-studies-heading">What I built<br /><span className="gradient-text">and how I tested it.</span></h2>
+          </div>
+          <p>Two client examples and one hands-on demo. Client identities are withheld for confidentiality.</p>
         </div>
-
         <div className="service-platform-grid">
-          {caseStudies.map(({ title, label, summary, tags, href }) => (
-            <Link
-              key={href}
-              href={href}
-              className="service-case-card focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent"
-            >
-              <div>
-                <span className="service-card-label">{label}</span>
-                <h3>{title}</h3>
-                <p>{summary}</p>
-                <ul className="project-tags" aria-label="Tools and workflows">
-                  {tags.map((tag) => (
-                    <li className="project-tag" key={tag}>
-                      <ToolLogo tool={tag} size={13} />
-                      {tag}
-                    </li>
-                  ))}
-                </ul>
-              </div>
-              <span className="service-card-link">
-                Read case study
-                <ArrowUpRight size={18} aria-hidden="true" />
-              </span>
-            </Link>
-          ))}
+          {featured.map((study) => <CaseStudyCard key={study.href} {...study} />)}
         </div>
+        <details className="group mt-6 rounded-xl border border-border bg-card p-5">
+          <summary className="flex cursor-pointer list-none items-center justify-between gap-3 font-semibold focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent [&::-webkit-details-marker]:hidden">
+            More case studies <ChevronDown size={18} aria-hidden="true" className="transition-transform group-open:rotate-180" />
+          </summary>
+          <div className="service-platform-grid mt-6">
+            {otherStudies.map((study) => <CaseStudyCard key={study.href} {...study} />)}
+          </div>
+        </details>
       </div>
     </section>
   )

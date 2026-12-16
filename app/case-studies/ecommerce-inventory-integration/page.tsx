@@ -32,11 +32,9 @@ export const metadata: Metadata = {
 }
 
 const outcomes = [
-  "More consistent product data management",
-  "Reduced reliance on repetitive manual entry",
-  "Clearer coordination between connected systems",
-  "More repeatable inventory and order workflows",
-  "Better documented operational processes",
+  "Verified that stock and price changes in Zoho Inventory reached the matching WooCommerce products and variations.",
+  "Verified the new-product flow with a WooCommerce draft so the catalog could be reviewed before publishing.",
+  "Backfilled WooCommerce product IDs in Zoho for mapped items. Records without usable SKUs or matching information still needed cleanup.",
 ]
 
 const caseStudySchema = {
@@ -89,7 +87,7 @@ export default function OperationsCaseStudyPage() {
           ],
           [
             "Plan synchronization and automation",
-            "Define how WooCommerce and Zoho should exchange product updates. Use Make.com and Zoho Flow for the workflow scenarios that carry information between the applications.",
+            "Use Zoho Inventory as the source of truth. Make.com sends product updates to WooCommerce using the mapped product and variation IDs.",
           ],
           [
             "Connect orders to downstream work",
@@ -103,7 +101,7 @@ export default function OperationsCaseStudyPage() {
         highlights: [
           [
             "Product and variant synchronization",
-            "The design covered product creation, variant updates, and reconciliation. Matching the corresponding records was critical to keeping edits attached to the intended product across WooCommerce and Zoho Inventory.",
+            "Tested product creation and stock and price updates, including on variations. Record matching was critical to keeping updates attached to the intended WooCommerce product.",
           ],
           [
             "Order and job coordination",

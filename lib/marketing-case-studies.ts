@@ -20,7 +20,7 @@ export const marketingCaseStudies = [
       ["Workflow implementation", "Configure payment and form triggers, conditional branches, delays, marketing emails, reminders, notifications, and task assignment. Define re-enrollment rules to prevent duplicate messages and review alternatives where subscription limits affect the design."],
       ["Quality assurance and handoff", "Prepare end-to-end tests for successful payments, missing forms, shared contacts, repeat events, acceptances, declines, and expired invitations. Use AI-assisted development for technical prototypes and review the implementation against the requirements."],
     ],
-    outcome: "The customer journey and its CRM tracking rules are defined. Integration and end-to-end testing are in progress. Production activation and customer outcomes remain unverified.",
+    outcome: "A controlled test payment triggered the HubSpot welcome email, and the onboarding form was submitted successfully. Later steps of the monthly campaign cycle are still being tested. This does not establish live customer or renewal outcomes.",
     tools: ["HubSpot Marketing Hub Professional", "HubSpot Sales Hub Professional", "HubSpot Content Hub Professional", "Netlify", "GitHub"],
   },
   {
