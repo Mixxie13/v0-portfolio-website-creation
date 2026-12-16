@@ -7,6 +7,7 @@ export type Project = {
   imageAlt?: string
   companionImage?: { src: string; alt: string }
   fullImage?: string
+  diagram?: readonly [string, string, string]
 }
 
 type Category = {
@@ -222,6 +223,7 @@ export const categories: Category[] = [
           "Built an AI agent that qualifies leads through conversation, checks availability, schedules appointments in connected calendar systems, and sends confirmation emails.",
         tags: ["n8n", "AI", "Sales Automation", "Lead Management"],
         image: null,
+        diagram: ["Qualify lead","Check availability","Book & confirm"],
       },
       {
         title: "RAG Knowledge Base Agents",
@@ -231,6 +233,7 @@ export const categories: Category[] = [
           "Created AI agents using Retrieval-Augmented Generation (RAG) to retrieve relevant information from company knowledge bases and documentation when generating responses.",
         tags: ["n8n", "AI", "RAG", "Knowledge Management"],
         image: null,
+        diagram: ["Receive question","Retrieve relevant docs","Draft an answer"],
       },
       {
         title: "YouTube Shorts & Reels Creator",
@@ -240,6 +243,7 @@ export const categories: Category[] = [
           "Set up an n8n workflow to convert long-form content into short-form content for YouTube Shorts and Instagram Reels with captions, transitions, and platform-specific formatting.",
         tags: ["n8n", "Video Automation", "Social Media", "Content"],
         image: null,
+        diagram: ["Use long-form content","Make short clips","Format & caption"],
       },
     ],
   },
@@ -328,6 +332,7 @@ export const categories: Category[] = [
           "Product Variants",
         ],
         image: null,
+        diagram: ["Read Zoho update","Match the product","Update the variation"],
       },
       {
         title: "Product Creation with Variant Support",
