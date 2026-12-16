@@ -4,16 +4,77 @@ export type Project = {
   details: string
   tags: string[]
   image: string | null
+  imageAlt?: string
   fullImage?: string
 }
 
 type Category = {
   label: string
   blurb: string
+  caseStudyHref?: string
   projects: Project[]
 }
 
 export const categories: Category[] = [
+  {
+    "label": "GoHighLevel",
+    "blurb": "A fictional skincare studio demo covering CRM setup, consultation intake, service routing, and a branded email.",
+    "caseStudyHref": "/case-studies/lumiere-gohighlevel",
+    "projects": [
+      {
+        "title": "Lumière CRM & Sales Pipeline",
+        "description": "A GoHighLevel CRM and eight-stage sales pipeline for a fictional skincare studio.",
+        "details": "I organized contact and opportunity fields, tags, and saved views for day-to-day follow-up. The demo was populated with 20 example contacts and 20 opportunities, with 10 contact Smart Lists and seven opportunity Smart Lists to demonstrate segmentation and pipeline review. All records and opportunity values were simulated.",
+        "tags": [
+          "GoHighLevel",
+          "CRM Configuration",
+          "Sales Pipeline",
+          "Smart Lists"
+        ],
+        "image": null
+      },
+      {
+        "title": "Lumière Consultation Form & Thank-You Page",
+        "description": "A branded lead form and confirmation screen built on native GoHighLevel fields.",
+        "details": "I styled the native form with custom CSS while keeping contact details, interested service, lead source, and communication preferences connected to the CRM. A controlled submission appeared in the form’s submission history and displayed the matching thank-you screen. The confirmation acknowledges an inquiry, not a booked appointment.",
+        "tags": [
+          "GoHighLevel",
+          "Forms",
+          "Custom CSS",
+          "Lead Capture"
+        ],
+        "image": null
+      },
+      {
+        "title": "Lumière Lead Capture Automation",
+        "description": "Route new and repeat consultation inquiries without creating a second open opportunity.",
+        "details": "The draft checks the contact for an open opportunity in the client acquisition pipeline. Repeat inquiries take a separate notification path. New opportunities route by service, using $120 for Hydrating Facial, $150 for Signature Facial, $180 for Anti-Aging Facial, and $0 for other or unspecified services. Both routes lead to a follow-up task and the confirmation email. I verified the saved configuration; the workflow was not published or run end to end.",
+        "tags": [
+          "GoHighLevel",
+          "Workflow Automation",
+          "Duplicate Prevention",
+          "Lead Routing"
+        ],
+        "image": "/projects/lumiere-workflow.png",
+        "fullImage": "/projects/lumiere-workflow.png",
+        "imageAlt": "Lumière lead capture workflow in the GoHighLevel builder"
+      },
+      {
+        "title": "Lumière Consultation Confirmation Email",
+        "description": "A branded HTML acknowledgment with a personalized first-name greeting.",
+        "details": "I saved the email in the draft workflow and checked the desktop and mobile previews in HighLevel. One controlled Gmail test showed the branding and first-name personalization working. It landed in Spam, so inbox placement remained unresolved. No customer emails were sent.",
+        "tags": [
+          "GoHighLevel",
+          "HTML Email",
+          "Personalization",
+          "Email Testing"
+        ],
+        "image": "/projects/lumiere-email.png",
+        "fullImage": "/projects/lumiere-email.png",
+        "imageAlt": "The branded Lumière confirmation email as rendered in Gmail"
+      }
+    ]
+  },
   {
     label: "HubSpot",
     blurb: "Workflows for sales outreach, customer onboarding, and monthly campaign responses.",

@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next"
 import { marketingCaseStudies } from "@/lib/marketing-case-studies"
+import { lumiereGoHighLevel } from "@/lib/operations-case-studies"
 
 const siteUrl = "https://work-with-vega.vercel.app"
 
@@ -15,6 +16,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...marketingCaseStudies.map(({ slug }) => ({
       url: `${siteUrl}/case-studies/${slug}`,
     })),
+
+    { url: `${siteUrl}${lumiereGoHighLevel.href}` },
 
     // Service pages
     {

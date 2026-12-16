@@ -2,6 +2,7 @@
 
 import { useState } from 'react'
 import Image from 'next/image'
+import Link from 'next/link'
 import { ToolLogo } from '@/components/tool-logo'
 import { ArrowDownRight, ArrowUpRight, ChevronDown, Workflow } from 'lucide-react'
 import { categories } from '@/lib/portfolio-projects'
@@ -125,6 +126,13 @@ export function Projects() {
           {activeBlurb}
         </p>
 
+        {activeCategoryData?.caseStudyHref && (
+          <Link href={activeCategoryData.caseStudyHref} className="mb-6 inline-flex items-center gap-2 text-sm font-medium text-accent hover:underline">
+            Explore the full Lumière case study
+            <ArrowUpRight size={15} aria-hidden="true" />
+          </Link>
+        )}
+
         <div className="project-grid">
           {projects.map((project, index) => {
             const isExpanded = selectedIndex === index
@@ -143,7 +151,7 @@ export function Projects() {
                   <div className="project-image">
                     <Image
                       src={project.image}
-                      alt={`${project.title} workflow`}
+                      alt={project.imageAlt ?? `${project.title} workflow`}
                       fill
                       sizes="(max-width: 767px) 100vw, 50vw"
                       className="object-contain"

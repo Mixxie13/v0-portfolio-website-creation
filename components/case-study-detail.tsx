@@ -1,3 +1,4 @@
+import type { ReactNode } from "react"
 import Link from "next/link"
 import { ToolLogo } from "@/components/tool-logo"
 import { ArrowLeft } from "lucide-react"
@@ -16,7 +17,7 @@ type CaseStudy = {
   relatedServices?: readonly (readonly [label: string, href: string])[]
 }
 
-export function CaseStudyDetail({ study }: { study: CaseStudy }) {
+export function CaseStudyDetail({ study, children }: { study: CaseStudy; children?: ReactNode }) {
   return (
     <main className="service-page">
       <section className="service-page-hero">
@@ -99,6 +100,7 @@ export function CaseStudyDetail({ study }: { study: CaseStudy }) {
           </div>
         </div>
       </section>
+      {children}
     </main>
   )
 }
