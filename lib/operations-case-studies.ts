@@ -22,4 +22,12 @@ export const businessReporting = {
   href: "/case-studies/crm-business-reporting",
 } as const
 
-export const operationsCaseStudies = [customerOperations, inventoryIntegration, businessReporting]
+export const lumiereGoHighLevel = {
+  title: "Lumière: Consultation Intake in GoHighLevel",
+  label: "Portfolio demo · GoHighLevel",
+  summary: "A consultation intake system for a fictional skincare studio, from CRM and lead form to service-based routing and a branded email.",
+  tags: ["GoHighLevel", "CRM", "Lead Capture", "Workflow Automation"],
+  href: "/case-studies/lumiere-gohighlevel",
+} as const
+
+export const operationsCaseStudies = [lumiereGoHighLevel, customerOperations, inventoryIntegration, businessReporting]
