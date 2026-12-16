@@ -18,7 +18,7 @@ const featured: CaseCard[] = [
   {
     title: "Syncing inventory with an online store",
     label: "Client work · Systems integration",
-    summary: "Set up Zoho Inventory as the source of truth. Verified that stock and price changes reached the matching WooCommerce products and variations.",
+    summary: "In a controlled test, a stock or price change in Zoho Inventory updated the matching WooCommerce variation automatically. No one had to enter the same change in the store.",
     tags: ["Zoho Inventory", "Make.com", "WooCommerce"],
     href: "/case-studies/ecommerce-inventory-integration",
     thumbnail: "/projects/zoho-to-woocommerce-product-creation.png",
@@ -26,7 +26,7 @@ const featured: CaseCard[] = [
   {
     title: "Connecting payment to HubSpot onboarding",
     label: "Client work · In progress",
-    summary: "Verified that a test payment triggered the welcome email and the onboarding form could be submitted. The later campaign stages are still being tested.",
+    summary: "In a controlled test, a HubSpot payment triggered the welcome email automatically. A separate test confirmed that the onboarding form could be submitted. Later campaign stages are still being tested.",
     tags: ["HubSpot", "Customer Onboarding", "Workflow Automation"],
     href: "/case-studies/brand-partnership-onboarding",
     thumbnail: "/projects/hubspot-onboarding-editor.png",
@@ -34,7 +34,7 @@ const featured: CaseCard[] = [
   {
     title: "Lumière: Consultation Intake in GoHighLevel",
     label: "Portfolio demo · Fictional studio",
-    summary: "Built a branded inquiry form, a sales pipeline, and a draft workflow that routes repeat inquiries without creating another open opportunity.",
+    summary: "A controlled test confirmed that the branded acknowledgment rendered in Gmail with the correct first-name greeting. This was a fictional demo, not a live client workflow.",
     tags: ["GoHighLevel", "Lead Capture", "Workflow Automation"],
     href: "/case-studies/lumiere-gohighlevel",
     thumbnail: "/projects/lumiere-email.png",
@@ -98,7 +98,7 @@ export function Experience() {
         <div className="section-heading">
           <div>
             <p className="eyebrow">SELECTED WORK</p>
-            <h2 id="case-studies-heading">What I built<br /><span className="gradient-text">and how I tested it.</span></h2>
+            <h2 id="case-studies-heading">What changed<br /><span className="gradient-text">and how I verified it.</span></h2>
           </div>
           <p>Two client examples and one hands-on demo. Client identities are withheld for confidentiality.</p>
         </div>
