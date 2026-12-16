@@ -13,6 +13,30 @@ export const metadata: Metadata = {
 
 const evidence = [
   {
+    src: "/projects/lumiere-pipeline.png",
+    alt: "Lumière client acquisition pipeline with fictional demo opportunities",
+    title: "Sales pipeline and example records",
+    caption: "A snapshot of the opportunity board during setup. All records and amounts are fictional demo data.",
+    width: 2048,
+    height: 1254,
+  },
+  {
+    src: "/projects/lumiere-form.png",
+    alt: "Lumière consultation form with a branded introduction and unfilled HighLevel fields",
+    title: "Consultation form",
+    caption: "The branded form uses native CRM fields for service interest, lead source, and communication preferences.",
+    width: 802,
+    height: 1452,
+  },
+  {
+    src: "/projects/lumiere-thank-you.png",
+    alt: "Lumière thank-you page with a checkmark and a message confirming receipt",
+    title: "Thank-you page",
+    caption: "The customer sees a confirmation that the request was received after submitting the form.",
+    width: 1034,
+    height: 1224,
+  },
+  {
     src: "/projects/lumiere-workflow.png",
     alt: "GoHighLevel draft workflow showing the Lumière form submission trigger and open-opportunity lookup",
     title: "Inside GoHighLevel",
@@ -64,13 +88,15 @@ export default function LumiereGoHighLevelPage() {
         <div className="site-container">
           <div className="service-section-heading">
             <h2 id="lumiere-evidence">Demo walkthrough and evidence</h2>
-            <p>Compare both branches, then see the workflow in HighLevel and the email as it rendered in Gmail.</p>
+            <p>Compare both branches, then see the actual pipeline, form, thank-you page, workflow, and email from the demo.</p>
           </div>
           <LumiereRoutingDemo />
           <div className="grid gap-5 lg:grid-cols-2">
             {evidence.map(({ src, alt, title, caption, width, height }) => (
               <figure key={src} className="overflow-hidden rounded-xl border border-border bg-card">
-                <Image src={src} alt={alt} width={width} height={height} className="h-auto w-full" />
+                <a href={src} target="_blank" rel="noopener noreferrer" aria-label={`View full image: ${title} (opens in a new tab)`} className="block bg-muted focus-visible:outline-2 focus-visible:outline-accent">
+                  <Image src={src} alt={alt} width={width} height={height} className="aspect-video w-full object-cover object-top" />
+                </a>
                 <figcaption className="p-5">
                   <p className="font-semibold">{title}</p>
                   <p className="mt-1 text-sm leading-relaxed text-muted-foreground">{caption}</p>

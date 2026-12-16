@@ -5,6 +5,7 @@ export type Project = {
   tags: string[]
   image: string | null
   imageAlt?: string
+  companionImage?: { src: string; alt: string }
   fullImage?: string
 }
 
@@ -31,7 +32,9 @@ export const categories: Category[] = [
           "Sales Pipeline",
           "Smart Lists"
         ],
-        "image": null
+        "image": "/projects/lumiere-pipeline.png",
+        "fullImage": "/projects/lumiere-pipeline.png",
+        "imageAlt": "Lumière demo sales pipeline with example opportunities in GoHighLevel"
       },
       {
         "title": "Lumière Consultation Form & Thank-You Page",
@@ -43,7 +46,13 @@ export const categories: Category[] = [
           "Custom CSS",
           "Lead Capture"
         ],
-        "image": null
+        "image": "/projects/lumiere-form.png",
+        "fullImage": "/projects/lumiere-form.png",
+        "imageAlt": "Lumière consultation form with branded header and native HighLevel fields",
+        "companionImage": {
+          "src": "/projects/lumiere-thank-you.png",
+          "alt": "Lumière thank-you page confirming receipt of a consultation request"
+        }
       },
       {
         "title": "Lumière Lead Capture Automation",
