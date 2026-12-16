@@ -32,7 +32,7 @@ export const metadata: Metadata = {
 }
 
 const outcomes = [
-  "Verified that stock and price changes in Zoho Inventory reached the matching WooCommerce products and variations.",
+  "In controlled stock and price tests, Make.com applied the changes to the matching WooCommerce products and variations without a second manual edit.",
   "Verified the new-product flow with a WooCommerce draft so the catalog could be reviewed before publishing.",
   "Backfilled WooCommerce product IDs in Zoho for mapped items. Records without usable SKUs or matching information still needed cleanup.",
 ]
@@ -67,7 +67,7 @@ export default function OperationsCaseStudyPage() {
       <CaseStudyDetail study={{
         title: card.title,
         status: card.label,
-        summary: card.summary,
+        summary: "In a controlled test, a stock or price change in Zoho Inventory updated the matching WooCommerce variation automatically. No one had to enter the same change in the store.",
         tools: card.tags,
         challenge: "The storefront, inventory system, and operational tools each needed different views of the same products and orders. Re-entering information made it harder to keep product records consistent and determine which order details downstream teams needed, particularly when products had multiple variants.",
         role: "I designed workflows around WooCommerce and Zoho Inventory, including product synchronization, variant handling, and order handoffs. I structured automation scenarios in Make.com and Zoho Flow, mapped product information to jobs in Simpro, and wrote procedures for maintaining the connected processes.",
