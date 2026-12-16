@@ -155,7 +155,8 @@ export function Projects() {
                         alt={project.imageAlt ?? project.title}
                         fill
                         sizes="(max-width: 767px) 50vw, 25vw"
-                        className="object-cover object-top"
+                        className="object-cover"
+                        style={{ objectPosition: "top" }}
                       />
                     </div>
                     <div className="relative min-w-0 overflow-hidden bg-[#f5efe6]">
@@ -164,7 +165,8 @@ export function Projects() {
                         alt={project.companionImage.alt}
                         fill
                         sizes="(max-width: 767px) 50vw, 25vw"
-                        className="object-cover object-top"
+                        className="object-cover"
+                        style={{ objectPosition: "top" }}
                       />
                     </div>
                   </div>
