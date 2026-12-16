@@ -24,7 +24,8 @@ export const metadata: Metadata = {
     locale: "en_US",
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
+    images: [{ url: "/opengraph-image", alt: "Vega Morada, CRM specialist and automation consultant" }],
     title: "Vega Morada | CRM Specialist & Automation Consultant",
     description,
   },
