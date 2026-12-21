@@ -12,7 +12,7 @@ type CaseStudy = {
   role: string
   flowTitle: string
   flow: readonly (readonly [title: string, description: string])[]
-  highlights: readonly (readonly [title: string, description: string])[]
+  highlights: readonly (readonly [title: string, description: string, relatedService?: readonly [label: string, href: string]])[]
   outcome: string | readonly string[]
   relatedServices?: readonly (readonly [label: string, href: string])[]
 }
@@ -74,10 +74,15 @@ export function CaseStudyDetail({ study, children }: { study: CaseStudy; childre
             <h2 id="project-implementation">Implementation highlights</h2>
           </div>
           <div className="service-capability-grid">
-            {study.highlights.map(([title, description]) => (
+            {study.highlights.map(([title, description, relatedService]) => (
               <article className="service-detail-card" key={title}>
                 <h3>{title}</h3>
-                <p>{description}</p>
+                <p>
+                  {description}
+                  {relatedService && (
+                    <> Learn more about my <Link href={relatedService[1]} className="font-medium text-accent underline underline-offset-4">{relatedService[0]}</Link> services.</>
+                  )}
+                </p>
               </article>
             ))}
           </div>
