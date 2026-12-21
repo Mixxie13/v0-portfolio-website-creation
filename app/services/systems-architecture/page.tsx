@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   title: "Business Systems Architecture",
 
   description:
-    "Business systems architecture for CRM, automation, integrations, applications, and data. Design connected systems with clear roles and reliable information flows.",
+    "Define which system owns each record, what data syncs, and how exceptions are handled across CRM, e-commerce, and business tools.",
 
   alternates: {
     canonical: "/services/systems-architecture",
@@ -197,6 +197,11 @@ const relatedServices = [
 
 const faqs = [
   {
+    question: "Can you sync Zoho Inventory with WooCommerce without double entry?",
+    answer:
+      "Yes. In a controlled test, I used Zoho Inventory as the source of truth and Make.com to pass stock and price changes to matching WooCommerce products and variations. The matching records updated without a second manual edit. Products with missing or unmatched IDs still needed review.",
+  },
+  {
     question: "What is business systems architecture?",
     answer:
       "Business systems architecture defines how CRM platforms, applications, databases, automation tools, integrations, data, and workflows fit together to support business operations. It helps clarify the role of each system and how information should move between them.",
@@ -312,11 +317,9 @@ export default function SystemsArchitecturePage() {
             </div>
 
             <div className="service-hero-copy">
-              <p>
-                Design a clearer technology environment around the way your
-                business operates. I help structure CRM platforms, automation,
-                integrations, applications, workflows, and data so each system
-                has a defined role.
+              <p>If teams enter the same information twice, start by deciding which system owns it. I map what moves between your tools, how records match, and what happens when a record can&apos;t be matched.</p>
+              <p className="mt-3 text-sm">
+                <Link href="/case-studies/brand-partnership-onboarding" className="font-medium text-accent underline underline-offset-4">See how I mapped a quiz, HubSpot payment, and onboarding into one customer journey.</Link>
               </p>
 
               <div

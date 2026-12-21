@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   title: "Reporting & Analytics | CRM Dashboards",
 
   description:
-    "Reporting and analytics for CRM and business operations, including dashboards, KPIs, data visibility, pipeline reporting, and operational reporting.",
+    "Build CRM and operational dashboards around the decisions your team needs to make. Define KPIs, check data quality, and make follow-up visible.",
 
   alternates: {
     canonical: "/services/reporting-analytics",
@@ -298,11 +298,9 @@ export default function ReportingAnalyticsPage() {
             </div>
 
             <div className="service-hero-copy">
-              <p>
-                Turn CRM and operational data into information your team can
-                actually use. I help organize reporting, dashboards, KPIs, and
-                business visibility around the questions and processes that
-                matter to your operations.
+              <p>Dashboards don&apos;t help if no one knows which numbers to trust. I define the decisions you need to make, check the underlying CRM data, and build reports that show what needs attention.</p>
+              <p className="mt-3 text-sm">
+                <Link href="/case-studies/b2b-partnership-outreach" className="font-medium text-accent underline underline-offset-4">See how I tracked delivery, replies, and account coverage in a HubSpot outreach campaign.</Link>
               </p>
 
               <div
