@@ -16,7 +16,7 @@ export const marketingCaseStudies = [
       ["Invite a replacement partner", "Give the replacement partner 24 hours to respond. Route exceptions for human review."],
     ],
     highlights: [
-      ["CRM configuration", "Map custom properties and form submissions to the appropriate contact, brand, company, and deal. Use the deal pipeline and brand-specific campaign tracking to keep each participation record distinct."],
+      ["CRM configuration", "Map custom properties and form submissions to the appropriate contact, brand, company, and deal. Use the deal pipeline and brand-specific campaign tracking to keep each participation record distinct.", ["systems architecture", "/services/systems-architecture"]],
       ["Workflow implementation", "Configure payment and form triggers, conditional branches, delays, marketing emails, reminders, notifications, and task assignment. Define re-enrollment rules to prevent duplicate messages and review alternatives where subscription limits affect the design."],
       ["Quality assurance and handoff", "Prepare end-to-end tests for successful payments, missing forms, shared contacts, repeat events, acceptances, declines, and expired invitations. Use AI-assisted development for technical prototypes and review the implementation against the requirements."],
     ],
@@ -42,7 +42,7 @@ export const marketingCaseStudies = [
     highlights: [
       ["CRM integrity", "Use record IDs for updates, reconcile duplicates and competing identities, and preserve brand-level ownership and associations inside multi-brand companies."],
       ["Sequence management", "Maintain templates and personalization tokens, prevent duplicate enrollment, classify replies, respect opt-outs and suppression, and route eligible replies to follow-up and meeting booking."],
-      ["Campaign reporting", "Monitor prospect qualification, verification, delivery, engagement, replies, meetings, and account coverage in dashboards and stakeholder updates."],
+      ["Campaign reporting", "Monitor prospect qualification, verification, delivery, engagement, replies, meetings, and account coverage in dashboards and stakeholder updates.", ["reporting and analytics", "/services/reporting-analytics"]],
     ],
     outcome: "The campaign scope included research, qualification, CRM preparation, activation, and ongoing audience optimization across hundreds of prospects.",
     tools: ["HubSpot Sales Hub Professional", "HubSpot CRM", "LinkedIn", "LinkedIn Sales Navigator"],

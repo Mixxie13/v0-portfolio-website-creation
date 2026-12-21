@@ -75,7 +75,7 @@ export default function LumiereGoHighLevelPage() {
       highlights: [
         ["CRM segmentation", "Ten contact Smart Lists and seven opportunity Smart Lists supported demo filtering and pipeline review. All records and amounts were simulated."],
         ["Native form with custom styling", "Native fields and submission handling stayed in HighLevel. A controlled form submission was recorded and the branded thank-you screen was checked."],
-        ["Draft workflow safeguards", "I checked all four service branches, duplicate settings, and the assigned follow-up task. HighLevel reported zero validation errors; I did not run the full workflow or publish it."],
+        ["Draft workflow safeguards", "I checked all four service branches, duplicate settings, and the assigned follow-up task. HighLevel reported zero validation errors; I did not run the full workflow or publish it.", ["workflow and operations consulting", "/services/workflow-operations-consulting"]],
       ],
       outcome: "One separate Gmail test confirmed the branded layout and personalized greeting. The message landed in Spam, so inbox placement remains unresolved. The workflow stayed unpublished and was not run end to end.",
       relatedServices: [
