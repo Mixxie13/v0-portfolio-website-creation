@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   title: "Workflow & Operations Consulting",
 
   description:
-    "Workflow and operations consulting for businesses that need clearer processes, better system design, fewer bottlenecks, and more efficient day-to-day operations.",
+    "Improve workflows where leads stall, teams duplicate work, or handoffs lack an owner. Map the process before automating it.",
 
   alternates: {
     canonical: "/services/workflow-operations-consulting",
@@ -297,11 +297,9 @@ export default function WorkflowOperationsConsultingPage() {
             </div>
 
             <div className="service-hero-copy">
-              <p>
-                Improve how work moves through your business. I help map
-                processes, identify bottlenecks, clarify handoffs, align
-                systems, and design practical workflows around the way your
-                operations actually work.
+              <p>When a lead stalls because nobody owns the next step, a new tool won&apos;t fix the handoff. I map the process, assign ownership, and decide what to automate and what still needs a person.</p>
+              <p className="mt-3 text-sm">
+                <Link href="/case-studies/lumiere-gohighlevel" className="font-medium text-accent underline underline-offset-4">Walk through the new and repeat inquiry paths in my GoHighLevel demo.</Link>
               </p>
 
               <div
