@@ -129,6 +129,13 @@ const relatedServices = [
     href: "/services/systems-integration",
     icon: GitBranch,
   },
+  {
+    title: "CRM reporting & dashboards",
+    description:
+      "Define pipeline metrics, create management dashboards, and reconcile report totals against the CRM.",
+    href: "/services/reporting-analytics",
+    icon: BarChart3,
+  },
 ]
 
 const faqs = [

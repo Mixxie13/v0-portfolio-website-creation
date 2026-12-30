@@ -18,10 +18,10 @@ const siteUrl = "https://work-with-vega.vercel.app"
 const pageUrl = `${siteUrl}/services/workflow-operations-consulting`
 
 export const metadata: Metadata = {
-  title: "Workflow & Operations Consulting",
+  title: "Business Process & Workflow Consultant",
 
   description:
-    "Improve workflows where leads stall, teams duplicate work, or handoffs lack an owner. Map the process before automating it.",
+    "Business process mapping and workflow consulting for CRM, customer onboarding, lead routing, approvals, task ownership, and automation planning.",
 
   alternates: {
     canonical: "/services/workflow-operations-consulting",
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: pageUrl,
-    title: "Workflow & Operations Consulting | Vega Morada",
+    title: "Business Process & Workflow Consultant | Vega Morada",
     description:
       "Map workflows, identify bottlenecks, improve business processes, and design practical operational systems with Vega Morada.",
     siteName: "Vega Morada",
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Workflow & Operations Consulting | Vega Morada",
+    title: "Business Process & Workflow Consultant | Vega Morada",
     description:
       "Workflow mapping, process improvement, operational systems, and practical workflow design for growing businesses.",
   },
@@ -183,6 +183,16 @@ const relatedServices = [
 
 const faqs = [
   {
+    question: "What does a business process consultant deliver?",
+    answer:
+      "A typical engagement produces a current-state workflow map, bottleneck and exception review, a proposed future-state workflow, an ownership matrix, a prioritized automation plan, and operating instructions. Implementation can be scoped separately so the plan does not depend on buying new tools.",
+  },
+  {
+    question: "Which CRM workflow steps should remain manual?",
+    answer:
+      "Keep decisions requiring judgment or authorization human-led, such as ambiguous account matching, unusual billing exceptions, or approval of an asset version. Automate routine actions only when the input, owner, next step, and failure path are clear. My fictional GoHighLevel intake demo illustrates how new and repeat inquiries can follow different paths in a draft workflow.",
+  },
+  {
     question: "What is workflow and operations consulting?",
     answer:
       "Workflow and operations consulting focuses on understanding how work moves through a business and improving the processes, responsibilities, systems, and information flows involved. The goal is to create clearer and more practical ways of working.",
@@ -297,7 +307,7 @@ export default function WorkflowOperationsConsultingPage() {
             </div>
 
             <div className="service-hero-copy">
-              <p>When a lead stalls because nobody owns the next step, a new tool won&apos;t fix the handoff. I map the process, assign ownership, and decide what to automate and what still needs a person.</p>
+              <p>When leads stall, customers repeat details, or an approval lacks an owner, a new tool won&apos;t fix the handoff. I help sales and operations teams map CRM workflows, customer onboarding, and internal approvals, then decide what to automate and what needs a person.</p>
               <p className="mt-3 text-sm">
                 <Link href="/case-studies/lumiere-gohighlevel" className="font-medium text-accent underline underline-offset-4">Walk through the new and repeat inquiry paths in my GoHighLevel demo.</Link>
               </p>
@@ -434,6 +444,21 @@ export default function WorkflowOperationsConsultingPage() {
               Every workflow is different, but consulting projects can cover
               the following operational and process areas.
             </p>
+          </div>
+
+          <div className="service-capability-grid mb-8" aria-label="Example project deliverables">
+            <article className="service-detail-card">
+              <h3>Current-state workflow map</h3>
+              <p>Capture the actual steps, systems, owners, delays, and handoffs before changing them.</p>
+            </article>
+            <article className="service-detail-card">
+              <h3>Future-state process and ownership</h3>
+              <p>Define who does the next action, what evidence or approval is required, and what triggers reminders or exception review.</p>
+            </article>
+            <article className="service-detail-card">
+              <h3>Automation and handover plan</h3>
+              <p>Prioritize repeatable CRM tasks, document manual decisions, and agree on positive and negative test scenarios before launch.</p>
+            </article>
           </div>
 
           <div className="service-deliverables-panel">

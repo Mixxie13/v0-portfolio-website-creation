@@ -148,6 +148,13 @@ const relatedServices = [
     href: "/services/systems-integration",
     icon: GitBranch,
   },
+  {
+    title: "Business process & workflow consulting",
+    description:
+      "Map the actual workflow, clarify responsibility and exceptions, then prioritize which steps should be automated.",
+    href: "/services/workflow-operations-consulting",
+    icon: Workflow,
+  },
 ]
 
 const faqs = [
