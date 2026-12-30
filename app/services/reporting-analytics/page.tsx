@@ -18,10 +18,10 @@ const siteUrl = "https://work-with-vega.vercel.app"
 const pageUrl = `${siteUrl}/services/reporting-analytics`
 
 export const metadata: Metadata = {
-  title: "Reporting & Analytics | CRM Dashboards",
+  title: "CRM Reporting & Dashboard Consultant",
 
   description:
-    "Build CRM and operational dashboards around the decisions your team needs to make. Define KPIs, check data quality, and make follow-up visible.",
+    "HubSpot and Zoho CRM reporting, sales pipeline dashboards, KPI tracking, and data quality checks for sales and operations teams.",
 
   alternates: {
     canonical: "/services/reporting-analytics",
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: pageUrl,
-    title: "Reporting & Analytics | CRM Dashboards | Vega Morada",
+    title: "CRM Reporting & Dashboard Consultant | Vega Morada",
     description:
       "Turn CRM and operational data into useful dashboards, reports, KPIs, and business visibility.",
     siteName: "Vega Morada",
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Reporting & Analytics | CRM Dashboards | Vega Morada",
+    title: "CRM Reporting & Dashboard Consultant | Vega Morada",
     description:
       "CRM dashboards, operational reporting, KPIs, pipeline visibility, and practical business analytics.",
   },
@@ -183,6 +183,16 @@ const relatedServices = [
 
 const faqs = [
   {
+    question: "What can a CRM reporting consultant deliver?",
+    answer:
+      "A reporting engagement can include a KPI dictionary, a field and data-quality review, pipeline and outreach dashboards, saved exception views, and a handover guide. For example, a sales manager might need open deals by stage and owner, aging by last activity, or replies and delivery by campaign. I agree on the definitions before building the reports.",
+  },
+  {
+    question: "How do you check whether a HubSpot or Zoho CRM dashboard is accurate?",
+    answer:
+      "I reconcile a small sample of underlying records against report totals, check date ranges and filters, define how duplicates and missing owner or stage values are handled, and document any limitations. In an outreach project I used HubSpot reporting to monitor delivery, replies, and account coverage; these are operational measures, not a claim of revenue uplift.",
+  },
+  {
     question: "What is CRM reporting?",
     answer:
       "CRM reporting organizes customer, lead, opportunity, pipeline, activity, and process information into reports or dashboards that make CRM data easier to understand and use. The exact reporting structure depends on the business process and the information teams need to monitor.",
@@ -298,7 +308,7 @@ export default function ReportingAnalyticsPage() {
             </div>
 
             <div className="service-hero-copy">
-              <p>Dashboards don&apos;t help if no one knows which numbers to trust. I define the decisions you need to make, check the underlying CRM data, and build reports that show what needs attention.</p>
+              <p>Need a CRM dashboard that shows which leads need action, which deals are stalled, and which campaigns are performing? I help sales and operations teams build useful HubSpot and Zoho CRM reports, starting with the underlying data and definitions.</p>
               <p className="mt-3 text-sm">
                 <Link href="/case-studies/b2b-partnership-outreach" className="font-medium text-accent underline underline-offset-4">See how I tracked delivery, replies, and account coverage in a HubSpot outreach campaign.</Link>
               </p>
@@ -436,6 +446,21 @@ export default function ReportingAnalyticsPage() {
               CRM data, operational processes, dashboards, KPIs, and connected
               reporting workflows.
             </p>
+          </div>
+
+          <div className="service-capability-grid mb-8" aria-label="Example project deliverables">
+            <article className="service-detail-card">
+              <h3>KPI definitions</h3>
+              <p>A metric dictionary specifying the source field, calculation, filter, time window, and owner for each number.</p>
+            </article>
+            <article className="service-detail-card">
+              <h3>Sales pipeline dashboard</h3>
+              <p>Open opportunities by stage and owner, aging and last activity, plus a review queue for missing next actions.</p>
+            </article>
+            <article className="service-detail-card">
+              <h3>Campaign reporting and QA</h3>
+              <p>Compare audience size, delivery, replies and account coverage; reconcile totals against CRM records and document missing information.</p>
+            </article>
           </div>
 
           <div className="service-deliverables-panel">

@@ -154,6 +154,13 @@ const relatedServices = [
     href: "/services/business-process-automation",
     icon: Workflow,
   },
+  {
+    title: "CRM & business systems architecture",
+    description:
+      "Define system ownership, matching rules, sync direction, and failure handling before building integrations.",
+    href: "/services/systems-architecture",
+    icon: Network,
+  },
 ]
 
 const faqs = [

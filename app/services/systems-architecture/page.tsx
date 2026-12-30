@@ -18,10 +18,10 @@ const siteUrl = "https://work-with-vega.vercel.app"
 const pageUrl = `${siteUrl}/services/systems-architecture`
 
 export const metadata: Metadata = {
-  title: "Business Systems Architecture",
+  title: "CRM & Business Systems Architecture Consultant",
 
   description:
-    "Define which system owns each record, what data syncs, and how exceptions are handled across CRM, e-commerce, and business tools.",
+    "Design CRM and business systems architecture around record ownership, API integrations, data flows, duplicate prevention, and exception handling.",
 
   alternates: {
     canonical: "/services/systems-architecture",
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: pageUrl,
-    title: "Business Systems Architecture | Vega Morada",
+    title: "CRM & Business Systems Architecture Consultant | Vega Morada",
     description:
       "Design connected CRM, automation, integration, application, and data architectures around practical business operations.",
     siteName: "Vega Morada",
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Business Systems Architecture | Vega Morada",
+    title: "CRM & Business Systems Architecture Consultant | Vega Morada",
     description:
       "Design connected business systems around CRM, automation, integrations, applications, workflows, and data.",
   },
@@ -197,6 +197,16 @@ const relatedServices = [
 
 const faqs = [
   {
+    question: "What does a CRM systems architecture engagement produce?",
+    answer:
+      "Typical outputs include a system-of-record map, an integration and data-flow diagram, field mapping, rules for record identity and duplicates, failure handling, and an implementation sequence. These documents help the business decide what stays native to the CRM, what needs an API, and where an operator needs to review an exception.",
+  },
+  {
+    question: "How do you prevent duplicate CRM records when the same customer submits twice?",
+    answer:
+      "Separate a repeat inquiry or attempt from a new paid relationship. Match by stable record identifiers and approved associations, then make the integration reuse or update the intended record on retries. In my brand onboarding implementation, the design distinguishes a shared contact from the individual brand and deal; customer-facing campaign automation is still being finalized.",
+  },
+  {
     question: "Can you sync Zoho Inventory with WooCommerce without double entry?",
     answer:
       "Yes. In a controlled test, I used Zoho Inventory as the source of truth and Make.com to pass stock and price changes to matching WooCommerce products and variations. The matching records updated without a second manual edit. Products with missing or unmatched IDs still needed review.",
@@ -317,7 +327,7 @@ export default function SystemsArchitecturePage() {
             </div>
 
             <div className="service-hero-copy">
-              <p>If teams enter the same information twice, start by deciding which system owns it. I map what moves between your tools, how records match, and what happens when a record can&apos;t be matched.</p>
+              <p>If HubSpot, Zoho, a website, or other business tools hold competing versions of the same record, start by deciding which system owns it. I design CRM-centered systems architecture: record identity, data flows, integration boundaries, and exception handling before implementation.</p>
               <p className="mt-3 text-sm">
                 <Link href="/case-studies/brand-partnership-onboarding" className="font-medium text-accent underline underline-offset-4">See how I mapped a quiz, HubSpot payment, and onboarding into one customer journey.</Link>
               </p>
@@ -455,6 +465,21 @@ export default function SystemsArchitecturePage() {
               Architecture projects vary by technology stack and business
               process, but the work can cover the following areas.
             </p>
+          </div>
+
+          <div className="service-capability-grid mb-8" aria-label="Example project deliverables">
+            <article className="service-detail-card">
+              <h3>System-of-record map</h3>
+              <p>Assign one source of truth for contacts, companies, deals, products, and important status changes.</p>
+            </article>
+            <article className="service-detail-card">
+              <h3>Data flow and identity rules</h3>
+              <p>Specify matching keys, field mappings, sync direction, retry behavior, and duplicate prevention.</p>
+            </article>
+            <article className="service-detail-card">
+              <h3>Exception and implementation plan</h3>
+              <p>Define failure alerts, reconciliation steps, test cases, access requirements, and the order in which integrations can safely be implemented.</p>
+            </article>
           </div>
 
           <div className="service-deliverables-panel">
